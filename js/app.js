@@ -53,8 +53,11 @@
   function getRequestedMonthId() {
     const params = new URLSearchParams(window.location.search);
     const q = params.get('ay');
-    if (q) return q.toLowerCase().trim();
-    const hashMatch = window.location.hash.match(/^#ay=([a-z0-9_-]+)/i);
+    if (q) {
+      const cleaned = q.toLowerCase().trim();
+      return /^[a-z0-9_-]{1,24}$/.test(cleaned) ? cleaned : null;
+    }
+    const hashMatch = window.location.hash.match(/^#ay=([a-z0-9_-]{1,24})$/i);
     if (hashMatch) return hashMatch[1].toLowerCase();
     return null;
   }
@@ -92,7 +95,7 @@
             type="button"
             class="${classes}"
             data-month-id="${BlogRenderers.esc(m.id)}"
-            style="--spine-color: ${BlogRenderers.esc(m.color)}"
+            style="--spine-color: ${BlogRenderers.esc(BlogRenderers.safeCssColor(m.color))}"
             title="${BlogRenderers.esc(titleAttr)}"
             aria-current="${isActive ? 'page' : 'false'}"
           >
@@ -113,7 +116,7 @@
             type="button"
             class="mobile-month-pill ${isActive ? 'is-active' : ''} ${isPublished ? '' : 'is-upcoming'}"
             data-month-id="${BlogRenderers.esc(m.id)}"
-            style="--spine-color: ${BlogRenderers.esc(m.color)}"
+            style="--spine-color: ${BlogRenderers.esc(BlogRenderers.safeCssColor(m.color))}"
           >
             ${BlogRenderers.esc(m.label)}
           </button>
@@ -131,7 +134,7 @@
             type="button"
             class="footer-month-btn ${isActive ? 'is-active' : ''} ${isPublished ? '' : 'is-upcoming'}"
             data-month-id="${BlogRenderers.esc(m.id)}"
-            style="--spine-color: ${BlogRenderers.esc(m.color)}"
+            style="--spine-color: ${BlogRenderers.esc(BlogRenderers.safeCssColor(m.color))}"
           >
             <span class="fm-dot" aria-hidden="true"></span>
             ${BlogRenderers.esc(m.label)}
@@ -154,10 +157,12 @@
   }
 
   function applyTheme(monthMeta) {
-    document.documentElement.style.setProperty('--active-month-color', monthMeta.color);
-    document.documentElement.style.setProperty('--active-month-accent', monthMeta.accent || monthMeta.color);
+    const primary = BlogRenderers.safeCssColor(monthMeta.color);
+    const accent = BlogRenderers.safeCssColor(monthMeta.accent || monthMeta.color, primary);
+    document.documentElement.style.setProperty('--active-month-color', primary);
+    document.documentElement.style.setProperty('--active-month-accent', accent);
     if (els.heroBadge) {
-      els.heroBadge.style.setProperty('--badge-color', monthMeta.color);
+      els.heroBadge.style.setProperty('--badge-color', primary);
     }
   }
 
@@ -318,7 +323,9 @@
   }
 
   function openLightbox(src, caption) {
-    els.lightboxImg.src = src;
+    const safeSrc = BlogRenderers.safeAssetPath(src);
+    if (!safeSrc) return;
+    els.lightboxImg.src = safeSrc;
     els.lightboxImg.alt = caption || 'Büyütülmüş görsel';
     if (caption) {
       els.lightboxCaption.textContent = caption;
@@ -338,6 +345,13 @@
   }
 
   function bindEvents() {
+    // Graceful logo fallback without inline onerror handlers (CSP compliant)
+    document.querySelectorAll('.sticky-logo, .footer-logo').forEach((img) => {
+      img.addEventListener('error', () => {
+        img.style.display = 'none';
+      });
+    });
+
     // Delegate month switching buttons across hero, mobile bar, and footer
     document.addEventListener('click', (e) => {
       const btn = e.target.closest('[data-month-id]');

@@ -15,6 +15,33 @@
       .replace(/'/g, '&#39;');
   }
 
+  function safeAssetPath(val) {
+    if (typeof val !== 'string') return '';
+    const trimmed = val.trim();
+    if (trimmed.includes('..')) return '';
+    return /^assets\/[a-zA-Z0-9._/-]+$/.test(trimmed) ? trimmed : '';
+  }
+
+  function safeExternalUrl(val) {
+    if (typeof val !== 'string') return '#';
+    try {
+      const parsed = new URL(val.trim());
+      if (parsed.protocol === 'https:' || parsed.protocol === 'http:') {
+        return parsed.href;
+      }
+      return '#';
+    } catch {
+      return '#';
+    }
+  }
+
+  function safeCssColor(val, fallback) {
+    if (typeof val === 'string' && /^#[0-9a-fA-F]{3,8}$/.test(val.trim())) {
+      return val.trim();
+    }
+    return fallback || '#14335c';
+  }
+
   function formatRichText(text) {
     if (!text) return '';
     const safe = esc(text);
@@ -45,12 +72,13 @@
   }
 
   function renderZoomImage(src, alt, caption, className = '') {
-    if (!src) return '';
+    const safeSrc = safeAssetPath(src);
+    if (!safeSrc) return '';
     const cap = caption || alt || '';
     return `
       <figure class="media-figure ${className}">
-        <button type="button" class="zoom-trigger" data-lightbox-src="${esc(src)}" data-lightbox-caption="${esc(cap)}" aria-label="Görseli büyüt: ${esc(alt || 'Fotoğraf')}">
-          <img src="${esc(src)}" alt="${esc(alt || '')}" loading="lazy" decoding="async" />
+        <button type="button" class="zoom-trigger" data-lightbox-src="${esc(safeSrc)}" data-lightbox-caption="${esc(cap)}" aria-label="Görseli büyüt: ${esc(alt || 'Fotoğraf')}">
+          <img src="${esc(safeSrc)}" alt="${esc(alt || '')}" loading="lazy" decoding="async" />
           <span class="zoom-hint" aria-hidden="true">Büyüt</span>
         </button>
         ${caption ? `<figcaption>${formatRichText(caption)}</figcaption>` : ''}
@@ -65,16 +93,17 @@
     const eyebrow = banner.eyebrow || '';
     const title = banner.title || section.title || '';
     const subtitle = banner.subtitle || '';
+    const safeBannerImg = safeAssetPath(banner.bannerImage);
 
-    if ((style === 'memorial' || banner.hasEmbeddedTitle) && banner.bannerImage && banner.hasEmbeddedTitle) {
+    if ((style === 'memorial' || banner.hasEmbeddedTitle) && safeBannerImg && banner.hasEmbeddedTitle) {
       return `
-        <div class="section-banner banner-artwork" style="--banner-bg: url('${esc(banner.bannerImage)}')">
+        <div class="section-banner banner-artwork" style="--banner-bg: url('${esc(safeBannerImg)}')">
           <div class="banner-artwork-backdrop" aria-hidden="true"></div>
           <div class="banner-artwork-frame">
             <h2 class="sr-only">${esc(title)}</h2>
             <img
               class="banner-artwork-img"
-              src="${esc(banner.bannerImage)}"
+              src="${esc(safeBannerImg)}"
               alt="${esc(title)}${subtitle ? ` — ${esc(subtitle)}` : ''}"
               decoding="async"
             />
@@ -92,8 +121,8 @@
     }
 
     if (style === 'memorial') {
-      const bgStyle = banner.bannerImage
-        ? `style="background-image: url('${esc(banner.bannerImage)}')"`
+      const bgStyle = safeBannerImg
+        ? `style="background-image: url('${esc(safeBannerImg)}')"`
         : '';
       return `
         <div class="section-banner banner-memorial" ${bgStyle}>
@@ -126,8 +155,8 @@
     }
 
     if (style === 'botanical') {
-      const bgStyle = banner.bannerImage
-        ? `style="background-image: url('${esc(banner.bannerImage)}')"`
+      const bgStyle = safeBannerImg
+        ? `style="background-image: url('${esc(safeBannerImg)}')"`
         : '';
       return `
         <div class="section-banner banner-botanical" ${bgStyle}>
@@ -143,8 +172,8 @@
     }
 
     if (style === 'photo') {
-      const bgStyle = banner.bannerImage
-        ? `style="background-image: url('${esc(banner.bannerImage)}')"`
+      const bgStyle = safeBannerImg
+        ? `style="background-image: url('${esc(safeBannerImg)}')"`
         : '';
       return `
         <div class="section-banner banner-photo" ${bgStyle}>
@@ -158,8 +187,9 @@
     }
 
     // Default themed banner using active month spine color
+    const bannerColor = safeCssColor(banner.color || monthMeta.accent || monthMeta.color);
     return `
-      <div class="section-banner banner-themed" style="--banner-color: ${esc(banner.color || monthMeta.accent || monthMeta.color)}">
+      <div class="section-banner banner-themed" style="--banner-color: ${esc(bannerColor)}">
         <div class="banner-note-card">
           <span class="note-tape" aria-hidden="true"></span>
           ${eyebrow ? `<span class="note-eyebrow">${esc(eyebrow)}</span>` : ''}
@@ -639,7 +669,7 @@
   function renderRichArticle(block) {
     const bodyHtml = (block.body || []).map(renderResearchInnerBlock).join('');
     const linksHtml = (block.links || []).length
-      ? `<div class="resource-links">${block.links.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer" class="resource-link">${esc(l.label)} ↗</a>`).join('')}</div>`
+      ? `<div class="resource-links">${block.links.map((l) => `<a href="${esc(safeExternalUrl(l.url))}" target="_blank" rel="noopener noreferrer nofollow" class="resource-link">${esc(l.label)} ↗</a>`).join('')}</div>`
       : '';
     const searchText = buildSearchAttr([
       block.title,
@@ -711,6 +741,9 @@
 
   global.BlogRenderers = {
     esc,
+    safeAssetPath,
+    safeExternalUrl,
+    safeCssColor,
     renderSection,
     countSectionEntries,
   };
