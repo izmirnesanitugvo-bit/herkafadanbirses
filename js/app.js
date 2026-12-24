@@ -140,10 +140,16 @@
       })
       .join('');
 
-    // Scroll active mobile pill into view
+    // Center active mobile pill horizontally without causing vertical scroll jump
     const activePill = els.mobileTrack.querySelector('.is-active');
-    if (activePill && activePill.scrollIntoView) {
-      activePill.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    if (activePill && els.mobileTrack.clientWidth > 0) {
+      const targetLeft =
+        activePill.offsetLeft -
+        (els.mobileTrack.clientWidth - activePill.offsetWidth) / 2;
+      els.mobileTrack.scrollTo({
+        left: Math.max(0, targetLeft),
+        behavior: 'smooth',
+      });
     }
   }
 
