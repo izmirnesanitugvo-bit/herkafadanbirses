@@ -29,9 +29,9 @@ Her ay `data/months/<ay-id>.json` dosyası ile tanımlanır ve aşağıdaki blok
 | `rich_article` | Serbest öğrenci makalesi, video/link kartları |
 
 ## Yayınlama
-- **Önerilen ana adres (Okul GitHub Pages — okul ağında ve tüm cihazlarda doğrulanmış):** https://izmirnesanitugvo-bit.github.io/blogsayfasi/
+- **Önerilen ana adres (Okul GitHub Pages — okul ağında ve tüm cihazlarda doğrulanmış):** https://izmirnesanitugvo-bit.github.io/herkafadanbirses/
 - **Alternatif ayna adres (Cloudflare Pages):** https://itugvoblog.pages.dev *(Not: okul ağı güvenlik duvarında `*.pages.dev` engellenebilir; ev/mobil ağlarda açılır.)*
-- **GitHub Deposu:** `izmirnesanitugvo-bit/blogsayfasi`
+- **GitHub Deposu:** `izmirnesanitugvo-bit/herkafadanbirses`
 
 Yeni ay eklendikten sonra:
 1. `node scripts/validate-data.mjs` çalıştırılır (JSON ve tüm görsel yolları kontrol edilir).
