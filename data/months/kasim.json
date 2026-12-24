@@ -11,6 +11,7 @@
       "title": "Ata’ya Mektuplar",
       "banner": {
         "style": "memorial",
+        "hasEmbeddedTitle": true,
         "eyebrow": "10 Kasım Özel Sayısı",
         "title": "Ata’ya Mektuplar",
         "subtitle": "10 Kasım’da sevgi, saygı ve sonsuz özlemle…",

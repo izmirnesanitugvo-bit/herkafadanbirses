@@ -66,6 +66,31 @@
     const title = banner.title || section.title || '';
     const subtitle = banner.subtitle || '';
 
+    if ((style === 'memorial' || banner.hasEmbeddedTitle) && banner.bannerImage && banner.hasEmbeddedTitle) {
+      return `
+        <div class="section-banner banner-artwork" style="--banner-bg: url('${esc(banner.bannerImage)}')">
+          <div class="banner-artwork-backdrop" aria-hidden="true"></div>
+          <div class="banner-artwork-frame">
+            <h2 class="sr-only">${esc(title)}</h2>
+            <img
+              class="banner-artwork-img"
+              src="${esc(banner.bannerImage)}"
+              alt="${esc(title)}${subtitle ? ` — ${esc(subtitle)}` : ''}"
+              decoding="async"
+            />
+          </div>
+          ${(eyebrow || subtitle) ? `
+            <div class="banner-artwork-bar">
+              <div class="container banner-artwork-bar-inner">
+                ${eyebrow ? `<span class="banner-eyebrow-light">${esc(eyebrow)}</span>` : ''}
+                ${subtitle ? `<p class="banner-artwork-sub">${esc(subtitle)}</p>` : ''}
+              </div>
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }
+
     if (style === 'memorial') {
       const bgStyle = banner.bannerImage
         ? `style="background-image: url('${esc(banner.bannerImage)}')"`
