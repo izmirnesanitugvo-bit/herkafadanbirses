@@ -1,0 +1,652 @@
+{
+  "id": "eylul",
+  "label": "Eylül",
+  "title": "Eylül Ayı — Yeni Döneme Merhaba",
+  "subtitle": "5. Sınıflardan Fikirler • Ayın Röportajı • Yazar Odağı: Jules Verne • Kütüphaneler • Ters Yüz 1 & 2",
+  "themeStyle": "botanical",
+  "sections": [
+    {
+      "id": "besinci-sinif-fikirleri",
+      "navLabel": "5. Sınıflar",
+      "title": "5. Sınıf Öğrencilerimizden Ortaokula Dair Fikirler",
+      "banner": {
+        "style": "botanical",
+        "eyebrow": "Yeni Başlangıçlar",
+        "title": "5. Sınıf Öğrencilerimizden Ortaokula Dair Fikirler",
+        "subtitle": "İlkokuldan ortaokula geçişin ilk izlenimleri"
+      },
+      "blocks": [
+        {
+          "type": "qa_cards",
+          "items": [
+            {
+              "student": "Deniz Hüseyin Baykal",
+              "grade": "5/C",
+              "qa": [
+                {
+                  "q": "1. Ortaokulda bir gün nasıl geçiyor?",
+                  "a": "Ortaokulda bir gün ilkokuldaki bir günden çok daha yoğun ama teneffüslerde istediğimiz zaman kantine çıkabildiğimiz için eğlenceli ve yoğun geçiyor."
+                },
+                {
+                  "q": "2. İlkokul-ortaokul farkı sizce neler?",
+                  "a": "Az önce de dediğim gibi dersler çok daha yoğun ve sınıf içi kurallarımız da daha dikkatli bir şekilde uygulanıyor. Örneğin, ders sırasında tuvalete gitme veya su doldurma gibi ihtiyaçların teneffüslerde karşılanması bekleniyor. Her dersin farklı hocaları var. Her dersin farklı ödevleri var ama ilkokulda yapamadığımız bazı şeyleri ortaokulda yapmamıza izin veriyorlar. Bence aradaki fark ders yoğunluğu, daha dikkatli bir şekilde uygulanan kurallar ve ilkokulda izin verilmeyen bazı şeylere izin verilmesi."
+                },
+                {
+                  "q": "3. Ortaokulda en çok neyi sevdiniz?",
+                  "a": "Birincisi kantinde istediğimiz zaman satın alım yapabilme ikincisi de kulüpler. Bu okula geldiğimde zaten seveceğimi anlamıştım. En sevdiğim şeyler: kantinde istediğimiz zaman istediğimiz şeyi alabilme ve kulüpler."
+                }
+              ]
+            },
+            {
+              "student": "Asmin Lena Arpa",
+              "grade": "5/C",
+              "qa": [
+                {
+                  "q": "1. Ortaokulda bir gün nasıl geçiyor?",
+                  "a": "Çok güzel ve eğlenceli geçiyor. Arkadaşlarımla istediğim zaman vakit geçirebiliyorum, oyun oynayabiliyorum. Öğretmenlerimle güzel ve keyifli vakitler geçirerek ders işliyoruz."
+                },
+                {
+                  "q": "2. İlkokul-ortaokul farkı sizce neler?",
+                  "a": "İlk olarak ortaokulda kantin var ve daha çok sınav var ama bence ortaokul daha güzel. Daha fazla ders var. Kurallar öğretmenler tarafından sıkı bir şekilde uygulanıyor."
+                },
+                {
+                  "q": "3. Ortaokulda en çok neyi sevdiniz?",
+                  "a": "Matematik, fen, Türkçe ve sosyal derslerine farklı öğretmenlerin girmesini ve kantinin olmasını sevdim."
+                }
+              ]
+            },
+            {
+              "student": "Bilge Mutlu",
+              "grade": "5/C",
+              "qa": [
+                {
+                  "q": "1. Ortaokulda bir gün nasıl geçiyor?",
+                  "a": "Çok güzel ve eğlenceli geçiyor. Derslerimi ve arkadaşlarımı çok seviyorum. Dersler çok keyifli bir şekilde işleniyor."
+                },
+                {
+                  "q": "2. İlkokul-ortaokul farkı sizce neler?",
+                  "a": "Artık yemekhanede istediğim gibi oturabiliyorum, kantinden istediğim gibi alışveriş yapabiliyorum. Bunlarla birlikte dersler daha yoğun bir şekilde geçiyor."
+                },
+                {
+                  "q": "3. Ortaokulda en çok neyi sevdiniz?",
+                  "a": "Kantini, drama derslerini ve kulüp derslerini."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ayin-roportaji",
+      "navLabel": "Ayın Röportajı",
+      "title": "Ayın Röportajı: Ebru Hasçakal",
+      "banner": {
+        "style": "botanical",
+        "eyebrow": "Ayın Röportajı",
+        "title": "KÜTÜPHANE ÖĞRETMENİMİZ EBRU HASÇAKAL",
+        "subtitle": "Kitapların Dünyasında Bir Gün"
+      },
+      "blocks": [
+        {
+          "type": "interview",
+          "title": "Kitapların Dünyasında Bir Gün: Kütüphane Öğretmenimizle Söyleşi",
+          "interviewers": "Atlas Kılınç & Metehan Karabaş",
+          "interviewee": "Ebru Hasçakal (Kütüphane Öğretmeni)",
+          "intro": [
+            "Bir kitabın kapağını açtığınızda sizi nasıl bir dünyanın beklediğini hiç düşündünüz mü? Kimi zaman bir kitapla maceraya atılır, kimi zaman yeni bilgiler keşfeder, kimi zaman da kendimizi hiç tanımadığımız karakterlerin hikâyelerinde buluruz. Peki, bütün bu kitapların bir araya geldiği kütüphanede bizleri neler bekliyor?",
+            "Okulumuzun kütüphanesi, yalnızca kitapların bulunduğu bir yer değil; merakın, keşfin, hayal gücünün ve öğrenmenin buluştuğu yaşayan bir alan. Her gün öğrencilerin kitaplarla buluştuğu, yeni dünyaların keşfedildiği bu güzel ortamın en önemli isimlerinden biri de kütüphane öğretmenimiz Ebru Hasçakal.",
+            "Kütüphane öğretmenimizin kitaplarla başlayan hikâyesini, kütüphanedeki bir gününü, öğrencilerin en çok hangi kitapları sevdiğini ve internet çağında kütüphanelerin neden hâlâ önemli olduğunu merak ettik. Kendisiyle kitapların, kütüphanelerin ve okuma sevgisinin üzerine keyifli bir söyleşi gerçekleştirdik. Şimdi sözü kendisine bırakıyor ve kitaplarla dolu bu güzel yolculuğa birlikte çıkıyoruz."
+          ],
+          "turns": [
+            {
+              "speaker": "Atlas KILINÇ",
+              "isHost": true,
+              "text": "Hocam merhaba. Kütüphane öğretmeni olmaya nasıl karar verdiniz? Çocukken de kitaplarla aranız bu kadar iyi miydi?"
+            },
+            {
+              "speaker": "Ebru HASÇAKAL",
+              "isHost": false,
+              "image": "assets/months/eylul/roportaj-1.jpg",
+              "imagePosition": "left",
+              "imageCaption": "Kütüphane öğretmenimizle söyleşi anı",
+              "text": "Merhaba çocuklar. Evet, çocukluğumdan beri kitaplarla aram çok iyiydi. Evimizde küçük bir kütüphanemiz vardı. Yeni bir kitap alıp eve geldiğimde, öncelikle kitabı elime alır ve sayfalarını koklardım. Yeni kitabın kendine özgü kokusu beni çok heyecanlandırırdı. Sonra da büyük bir merakla kitabımı okumaya başlardım. Bence bu, çok güzel bir duygu.\n\nZamanla kitap sevgimin daha da büyüdüğünü fark ettim. Kütüphane öğretmenliği de kitap sevgisini çocuklara ve genç zihinlere ulaştırabilmek için benim için çok güzel bir alan oldu."
+            },
+            {
+              "speaker": "Atlas KILINÇ",
+              "isHost": true,
+              "text": "Peki hocam, okulumuz kütüphanesinde bir gününüz nasıl geçiyor? Dışarıdan bakınca sadece kitaplar diziliyor gibi görünebilir ama arka planda nasıl bir emek var?"
+            },
+            {
+              "speaker": "Ebru HASÇAKAL",
+              "isHost": false,
+              "text": "Evet, güzel bir soru. Kütüphanede elbette kitapları sisteme kaydetmek, kataloglarına göre sıralamak ve yerleştirmek gibi işlerimiz var. Ancak benim için en keyifli bölüm, öğrencilerimizi karşılamak ve onların ilgi alanlarına uygun kitapları bulmalarına yardımcı olmak.\n\nÖğrencilerimize kitaplarını ödünç veriyor, kitaplarını okuduktan sonra onların düşüncelerini ve geri bildirimlerini dinliyoruz. Kütüphanemiz sürekli hareketli, yaşayan bir yer. Cıvıl cıvıl öğrencilerimiz neşeyle geliyor, kitaplarını alıyor ve yine neşeyle ayrılıyorlar. Bu da kütüphanemizi çok güzel bir ortam hâline getiriyor."
+            },
+            {
+              "speaker": "Atlas KILINÇ",
+              "isHost": true,
+              "text": "“Ben kitap okumayı hiç sevmiyorum.” diyen bir öğrenci kütüphaneden içeri girdiğinde ona ilk yaklaşımınız nasıl oluyor?"
+            },
+            {
+              "speaker": "Ebru HASÇAKAL",
+              "isHost": false,
+              "image": "assets/months/eylul/roportaj-2.jpg",
+              "imagePosition": "right",
+              "imageCaption": "Okul kütüphanemizde öğrencilerimiz ve öğretmenimiz",
+              "text": "Aslında ben kitap okumayı sevmeyen bir öğrenci olduğuna inanmıyorum. Her öğrenci kitap okumayı sevebilir; önemli olan kendi ilgi alanına ve zevkine uygun kitabı bulabilmek.\n\nÖğrencilere kitap önerirken öncelikle onlara hangi alanlara ilgi duyduklarını soruyorum. Bilim mi, macera mı, fantastik mi, polisiye mi? Onları tanıdıktan sonra ilgi alanlarına uygun kitapları öneriyorum. Doğru kitabı bulduklarında kitap okumaya karşı ilgilerinin de arttığını görüyorum."
+            },
+            {
+              "speaker": "Metehan KARABAŞ",
+              "isHost": true,
+              "text": "Peki hocam, kütüphanemizde ortaokul öğrencilerinin en çok ilgi gösterdiği türler veya yazarlar hangileri?"
+            },
+            {
+              "speaker": "Ebru HASÇAKAL",
+              "isHost": false,
+              "text": "Ortaokul öğrencilerimiz özellikle fantastik ve polisiye kitaplardan çok keyif alıyorlar. Ahmet Ümit, Şermin Yaşar ve Miyase Sertbarut öğrencilerimizin severek okuduğu yazarlar arasında. Bunun yanı sıra bilim, uzay ve keşif konulu kitaplar da öğrencilerimiz tarafından ilgiyle okunuyor ve ödünç alınıyor."
+            },
+            {
+              "speaker": "Metehan KARABAŞ",
+              "isHost": true,
+              "text": "Günümüzde herkes aradığı bilgiye cep telefonundan saniyeler içinde ulaşabiliyor. Sizce internet çağında kütüphaneler önemini kaybetti mi?"
+            },
+            {
+              "speaker": "Ebru HASÇAKAL",
+              "isHost": false,
+              "image": "assets/months/eylul/roportaj-3.jpg",
+              "imagePosition": "left",
+              "imageCaption": "Keyifli söyleşimizin ardından",
+              "text": "Aksine, kütüphanelerin önemini hiçbir zaman kaybetmeyeceğini düşünüyorum. İnternette çok fazla bilgiyle karşılaşıyoruz ve bu bilgilerin doğruluğunu her zaman bilemeyebiliyoruz. Kütüphanelerde ise öğrencilerimizin yaşlarına ve ihtiyaçlarına uygun, güvenilir kaynaklara ulaşabilmeleri mümkün.\n\nBu nedenle kütüphaneler her zaman önemli olacak. Öğrencilerimiz de bilgiye ulaşmak, araştırmak, öğrenmek ve keşfetmek için kütüphanelerden yararlanmaya devam edecekler."
+            },
+            {
+              "speaker": "Metehan KARABAŞ",
+              "isHost": true,
+              "text": "Kütüphanenizde unutamadığınız, eğlenceli bir anınız var mı?"
+            },
+            {
+              "speaker": "Ebru HASÇAKAL",
+              "isHost": false,
+              "text": "Özellikle ilkokul öğrencilerimizle yaşadığımız çok tatlı anılar oluyor. Bazen kütüphaneye geliyorlar, kitap okumaya öyle dalıyorlar ki zilin çaldığını duymuyorlar. Hatta zamanın nasıl geçtiğini fark etmedikleri için derse geç kaldıkları bile oluyor. Sanırım kütüphanede zaman gerçekten çok hızlı geçiyor!"
+            },
+            {
+              "speaker": "Metehan KARABAŞ",
+              "isHost": true,
+              "text": "Son olarak okulumuzun öğrencilerine ve blog okurlarımıza vermek istediğiniz bir mesaj var mı?"
+            },
+            {
+              "speaker": "Ebru HASÇAKAL",
+              "isHost": false,
+              "text": "Evet, internet çağındayız ve artık pek çok bilgiye telefonlarımızdan kolayca ulaşabiliyoruz. Ancak kütüphanelerin yerini hiçbir şeyin tutamayacağını düşünüyorum.\n\nKütüphane yalnızca kitap ödünç alınan bir yer değildir. Aynı zamanda araştırabileceğimiz, ders çalışabileceğimiz, sessizce kitap okuyabileceğimiz, yeni bilgiler öğrenebileceğimiz ve hayal dünyamızı geliştirebileceğimiz özel bir yerdir. Bu yüzden sizlere tavsiyem, kütüphanelerden mümkün olduğunca yararlanmanız ve kendinize uygun kitapları keşfetmeniz. Belki de hayatınızın en güzel kitaplarından biri, henüz kütüphanenin bir rafında sizi bekliyordur."
+            },
+            {
+              "speaker": "Atlas KILINÇ – Metehan KARABAŞ",
+              "isHost": true,
+              "text": "Teşekkür ederiz hocam."
+            },
+            {
+              "speaker": "Ebru HASÇAKAL",
+              "isHost": false,
+              "text": "Ben teşekkür ederim, çocuklar. Keyifli okumalar!"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ayin-yazari",
+      "navLabel": "Yazar Odağı",
+      "title": "Eylül Ayı Yazar Odağı: Jules Verne",
+      "banner": {
+        "style": "botanical",
+        "eyebrow": "Eylül Ayı Yazar Odağı",
+        "title": "JULES VERNE",
+        "subtitle": "Hayal Gücünün ve Bilimkurgunun Öncüsü"
+      },
+      "blocks": [
+        {
+          "type": "author_spotlight",
+          "title": "Hayal Gücünün ve Bilimkurgunun Öncüsü: Jules Verne",
+          "name": "Jules Verne",
+          "years": "1828–1905",
+          "portrait": "assets/months/eylul/jules-verne.jpg",
+          "portraitCaption": "Biliyor muydunuz? Jules Verne 1889'da görüntülü konuşmayı (Phonotelephote) hayal etmişti.",
+          "quote": "İnsanın hayal edebildiği her şey, başka bir insanın gerçeğe dönüştürebileceği bir şeydir.",
+          "quoteAuthor": "Jules Verne",
+          "lead": "Okul edebiyat ve kültür blogumuzun bu ayki konuğu, çağının çok ötesinde bir hayal gücüne sahip olan, modern bilimkurgunun babası Fransız yazar Jules Verne (1828–1905). İnsanoğlunun henüz aya adım atmadığı, denizaltıların hayal bile edilemediği bir dönemde yazdığı romanlarla bilime, keşiflere ve geleceğe ışık tutan devasa bir edebiyat çınarını yakından tanıyalım.",
+          "sections": [
+            {
+              "heading": "1. Liman Kentinden Geleceğin Dünyasına: Yazarın Hayatı",
+              "paragraphs": [
+                "Jules Verne, 8 Şubat 1828 tarihinde Fransa'nın Nantes liman kentinde dünyaya geldi. Deniz tüccarları ve gemilerle dolu bu liman kenti, onun çocuk yaştan itibaren uzak diyarlara, keşfedilmemiş kıtalara ve gizemli okyanuslara merak salmasını sağladı. Ailesinin isteği üzerine hukuk eğitimi alsa da içindeki edebiyat ve bilim tutkusuna engel olamayarak oyunlar, öyküler ve incelemeler yazmaya başladı.",
+                "Verne'in yazarlık kariyerindeki dönüm noktası, ünlü yayıncı Pierre-Jules Hetzel ile tanışması oldu. Bu ortaklık sonucunda 50'den fazla romanı içeren devasa 'Olağanüstü Yolculuklar' (Voyages Extraordinaires) serisi doğdu. Jules Verne, romanlarında sadece fantastik hikâyeler anlatmakla kalmadı; çağının coğrafya, matematik, fizik ve mühendislik bilgilerini büyüleyici bir kurguyla harmanlayarak genç nesillere okuma ve araştırma sevgisini aşıladı."
+              ]
+            },
+            {
+              "heading": "2. Geleceği Gören Yazar: Verne'in Bilimsel Öngörüleri",
+              "paragraphs": [
+                "Jules Verne’i bir masal anlatıcısından ayıran en temel fark; hikâyelerini dönemin fizik, matematik ve coğrafya verilerine dayandırmasıydı. Romanlarında hayal ettiği birçok teknoloji, yıllar sonra birebir icat edildi:"
+              ],
+              "bullets": [
+                "**Denizaltı (Nautilus):** Denizler Altında 20.000 Fersah romanında Kaptan Nemo’nun kullandığı elektrikli nükleer benzeri denizaltı, modern nükleer denizaltıların ilham kaynağı oldu.",
+                "**Ay Kapsülü & Fırlatma Üssü:** Aya Yolculuk kitabında 3 kişilik ekibin Florida'dan fırlatılan bir mermi kapsülle Ay'a gönderilmesi, tam 100 yıl sonra gerçekleşen Apollo 11 göreviyle birebir örtüştü.",
+                "**Görüntülü İletişim:** 1889 Yılında Bir Amerikalı Gazetecinin Güncesi eserinde tanımladığı sesli ve görüntülü hatlar (Phonotelephote), günümüz görüntülü arama teknolojilerini müjdeledi."
+              ]
+            }
+          ],
+          "worksTable": {
+            "heading": "3. Başyapıtları",
+            "columns": ["Eser Adı", "Ana Konu & Tematik Vurgu", "Öne Çıkan Değerler"],
+            "rows": [
+              [
+                "**80 Günde Devriâlem**",
+                "Phileas Fogg ve yardımcısı Passepartout'nun dünyayı 80 günde gezme iddiası.",
+                "Zaman yönetimi, azim, disiplin ve dostluk."
+              ],
+              [
+                "**Denizler Altında 20.000 Fersah**",
+                "Kaptan Nemo ve Nautilus ile okyanus derinliklerindeki sıra dışı macera.",
+                "Doğaya saygı, özgürlük tutkusu ve bilimsel merak."
+              ],
+              [
+                "**Dünyanın Merkezine Yolculuk**",
+                "Bir yanardağ kraterinden yer kabuğunun altındaki kayıp dünyaya inen bilim ekibi.",
+                "Keşif ruhu, cesaret ve jeolojik sorgulama."
+              ],
+              [
+                "**Aya Yolculuk**",
+                "İnsanlığın Dünya atmosferini aşıp Ay'a ulaşma mücadelesi.",
+                "Mühendislik dehası, dayanışma ve sınırları zorlama."
+              ]
+            ]
+          },
+          "student": "Arda Kaptan",
+          "grade": "6/A"
+        }
+      ]
+    },
+    {
+      "id": "kutuphaneler-arastirma",
+      "navLabel": "Ayın Araştırması",
+      "title": "Kütüphaneler Nasıl Doğdu & Dünyanın En İlginç Kütüphaneleri",
+      "banner": {
+        "style": "botanical",
+        "eyebrow": "Ayın Araştırması",
+        "title": "DÜNYANIN EN İLGİNÇ KÜTÜPHANELERİ",
+        "subtitle": "Öğrencilerimizin gözünden kütüphanelerin tarihi ve mimari harikalar"
+      },
+      "blocks": [
+        {
+          "type": "research_collection",
+          "entries": [
+            {
+              "title": "Kütüphaneler Nasıl Doğdu & Dünyanın En İlginç 5 Kütüphanesi",
+              "student": "Mert Uras Gür",
+              "grade": "5/A",
+              "blocks": [
+                { "type": "heading", "text": "Kütüphaneler Nasıl Doğdu?" },
+                { "type": "text", "text": "Yazının icadından önce bilgiler sözlü olarak aktarılıyordu. Ancak insanlar yazıyı geliştirdikten sonra bu bilgileri saklayacak güvenli yerlere ihtiyaç duymaya başladı. İlk kütüphaneler de bu ihtiyaçtan doğdu." },
+                { "type": "subheading", "text": "İlk Kayıtlar ve Arşivler" },
+                { "type": "text", "text": "Yaklaşık 5.000 yıl önce Mezopotamya'da Sümerler, bilgileri kil tabletler üzerine yazıyordu. Tapınaklar ve saraylarda binlerce tablet bir arada tutulmaya başlandı. Bunlar bugünkü anlamda kütüphanelerin ilk örnekleri sayılabilir. Bu erken koleksiyonlarda:" },
+                { "type": "bullets", "items": ["Vergi kayıtları", "Ticaret belgeleri", "Yasalar", "Dini metinler saklanıyordu."] },
+                { "type": "subheading", "text": "Orta Çağ'da Kütüphaneler" },
+                { "type": "text", "text": "Antik Çağ’ın ardından bilgi büyük ölçüde manastırlarda, medreselerde ve saraylarda korunurdu. Rahipler ve kâtipler kitapları tek tek elle çoğaltıyordu. Bu nedenle kitaplar çok değerliydi ve kütüphaneler herkese açık değildi." },
+                { "type": "subheading", "text": "Matbaanın Etkisi" },
+                { "type": "text", "text": "15. yüzyılda Johannes Gutenberg'in matbaayı geliştirmesi büyük bir dönüm noktası oldu. Bunun sonucunda:" },
+                { "type": "bullets", "items": ["Kitap üretimi hızlandı.", "Kitaplar ucuzladı.", "Daha fazla insan okumaya başladı.", "Modern halk kütüphanelerinin temelleri atıldı."] },
+                { "type": "heading", "text": "Dünyanın En İlginç 5 Kütüphanesi" },
+                {
+                  "type": "place",
+                  "title": "1. İskenderiye Kütüphanesi (Mısır)",
+                  "paragraphs": ["Belki de tarihin en ünlü kütüphanesi. Antik Çağ’da dünyanın bilgisini tek bir yerde toplama amacıyla kuruldu. Binlerce papirüs tomarı barındırdığı düşünülüyor. Bilim insanları, matematikçiler ve filozoflar burada çalışıyordu. Yok oluşu hâlâ tarihin en büyük kültürel kayıplarından biri olarak görülür."],
+                  "why": "Çünkü dünyanın tüm bilgisini toplama fikri, internet çağından iki bin yıl önce ortaya atılmıştı.",
+                  "images": ["assets/months/eylul/mert-iskenderiye.jpg"]
+                },
+                {
+                  "type": "place",
+                  "title": "2. Trinity College Kütüphanesi (İrlanda)",
+                  "paragraphs": ["Dublin'deki bu kütüphane, masallardan çıkmış gibi görünür. 17. yüzyılda inşa edildi. Ünlü \"Long Room\" salonu yaklaşık 65 metre uzunluğundadır. Yüz binlerce eski kitabı barındırır. Dünyaca ünlü \"Book of Kells\" adlı el yazması eser burada korunur."],
+                  "why": "Tavana kadar yükselen ahşap rafları nedeniyle birçok kişi burayı gerçek bir \"Harry Potter Kütüphanesi\" gibi görür.",
+                  "images": ["assets/months/eylul/mert-trinity.png"]
+                },
+                {
+                  "type": "place",
+                  "title": "3. Strahov Manastırı Kütüphanesi (Çekya)",
+                  "paragraphs": ["Prag'da bulunan bu kütüphane sanat eseri gibidir. 12. yüzyıldan kalma bir manastırın parçasıdır. Tavanları olağanüstü fresklerle süslenmiştir. Binlerce nadir el yazması içerir. Teoloji ve felsefe koleksiyonlarıyla ünlüdür."],
+                  "why": "Bazı ziyaretçiler kitaplardan çok tavan resimlerini incelemek için gelir.",
+                  "images": ["assets/months/eylul/mert-strahov.jpg"]
+                },
+                {
+                  "type": "place",
+                  "title": "4. Tianjin Binhai Kütüphanesi (Çin)",
+                  "paragraphs": ["Geleceğin kütüphanesine benzeyen modern bir yapı. 2017 yılında açıldı. Ortasında dev bir küre bulunur. Dalga şeklindeki beyaz raflarıyla ünlüdür. Uzay gemisini andıran bir tasarıma sahiptir."],
+                  "why": "İçeri girdiğinizde kendinizi bir bilim kurgu filminde gibi hissedebilirsiniz.",
+                  "images": ["assets/months/eylul/mert-tianjin.png"]
+                },
+                {
+                  "type": "place",
+                  "title": "5. Admont Manastır Kütüphanesi (Avusturya)",
+                  "paragraphs": ["Dünyanın en büyük manastır kütüphanelerinden biridir. Barok mimarinin şaheserlerinden sayılır. Beyaz ve altın renklerin hâkim olduğu görkemli bir iç mekâna sahiptir. Tarihi el yazmaları ve nadir eserler içerir. Tavan freskleri bilgi ve aydınlanmayı simgeler."],
+                  "why": "Bir kütüphaneden çok bir saray salonuna benzer.",
+                  "images": ["assets/months/eylul/mert-admont.jpg"]
+                }
+              ]
+            },
+            {
+              "title": "Kütüphanelerin Tarihi ve Dünyanın En İlginç Kütüphaneleri",
+              "student": "Defne Ülgüel",
+              "grade": "5/A",
+              "blocks": [
+                { "type": "heading", "text": "Kütüphaneler Nasıl Doğdu?" },
+                {
+                  "type": "bullets",
+                  "items": [
+                    "**Antik Çağ:** İnsanlar yazıyı kullanmaya başladıktan sonra kil tabletleri ve papirüsleri toplamaya başladılar. Eski Mezopotamya'da önemli tablet arşivleri oluşturuldu.",
+                    "**MÖ 7. yüzyıl:** Asur Kralı Asurbanipal, Ninova'da binlerce kil tabletten oluşan büyük bir koleksiyon oluşturdu. Bu, bilinen en eski büyük kütüphanelerden biridir.",
+                    "**Antik Yunan:** İskenderiye Kütüphanesi kuruldu ve dönemin en önemli bilgi merkezlerinden biri haline geldi.",
+                    "**Orta Çağ:** Kitaplar çoğunlukla manastırlarda ve eğitim kurumlarında korunuyordu. El yazması kitaplar çoğaltılıyordu.",
+                    "**Matbaanın icadı (15. yüzyıl):** Kitapların daha hızlı ve çok sayıda basılmasıyla kütüphaneler yaygınlaştı.",
+                    "**Günümüzde:** Kütüphanelerde yalnızca kitaplar değil; dergiler, gazeteler, e-kitaplar, sesli kitaplar ve dijital kaynaklar da bulunuyor."
+                  ]
+                },
+                { "type": "text", "text": "Özetle kütüphaneler insanların bilgiyi kaybetmemek, korumak, çoğaltmak ve gelecek nesillere aktarmak istemesiyle oluşmuştur." },
+                { "type": "heading", "text": "Kütüphaneler Hakkında Bilgiler" },
+                {
+                  "type": "bullets",
+                  "ordered": true,
+                  "items": [
+                    "İlk kütüphaneyi Asur Kralı Asurbanipal kurmuştur.",
+                    "İlk kütüphane Ninova’da kurulmuştur. (Günümüzde Irak sınırları içinde yer alır.)",
+                    "Türkiye’nin en büyük kütüphanelerinden bazıları Cumhurbaşkanlığı Millet Kütüphanesi, Milli Kütüphane ve Rami Kütüphanesidir."
+                  ]
+                },
+                { "type": "heading", "text": "Dünyanın En İlginç Kütüphaneleri" },
+                {
+                  "type": "place",
+                  "title": "Bibliotheca Alexandrina – Mısır",
+                  "paragraphs": ["İskenderiye'de denize yakın konumda bulunan bu modern kütüphane, eğimli ve devasa bir disk şeklindeki mimarisiyle dikkat çeker."],
+                  "images": ["assets/months/eylul/defne-alexandrina.png"]
+                },
+                {
+                  "type": "place",
+                  "title": "Stuttgart Şehir Kütüphanesi – Almanya",
+                  "paragraphs": ["Dışarıdan büyük beyaz bir küp gibi görünür. İç kısmında ise kitap raflarının çevrelediği devasa, geometrik bir iç mekân bulunur."],
+                  "images": ["assets/months/eylul/defne-stuttgart.png"]
+                },
+                {
+                  "type": "place",
+                  "title": "Tree House Library – Endonezya",
+                  "paragraphs": ["Doğayla iç içe tasarlanmış bazı küçük kütüphaneler, kitap okumayı açık havayla birleştiriyor. Ağaçların arasında veya yükseltilmiş ahşap yapılarda kitap okumak mümkün."],
+                  "images": ["assets/months/eylul/defne-treehouse.jpg"]
+                }
+              ]
+            },
+            {
+              "title": "Gezici Kütüphaneler ve Kütüphanelerin Doğuşu",
+              "student": "Selen Atasoy",
+              "grade": "5/A",
+              "blocks": [
+                { "type": "heading", "text": "Kütüphaneler Nasıl Doğdu?" },
+                { "type": "text", "text": "İnsanlar çok eski zamanlarda yaşadıklarını, yaptıkları ticaretleri, kanunları ve hikayeleri unutmamak için kil tabletler üzerine yazmaya başladılar. Zamanla bu tabletlerin sayısı o kadar çoğaldı ki onları kaybetmemek ve arandığında kolayca bulabilmek için özel binalarda toplama ihtiyacı doğdu. İşte kütüphaneler ilk kez yaklaşık 5.000 yıl önce Mezopotamya’da bu şekilde ortaya çıktı. Zamanla papirüs ruloları ve kağıttan kitaplar üretildikçe kütüphaneler büyüdü ve günümüzdeki halini aldı." },
+                { "type": "heading", "text": "Dünyanın En İlginç Kütüphanelerinden Örnekler" },
+                {
+                  "type": "place",
+                  "title": "Eşekli Kütüphane (Biblioburro) – Kolombiya",
+                  "paragraphs": ["Dağlık köylerde yaşayan ve kitaba ulaşamayan çocuklar için Luis Soriano adındaki bir öğretmen tarafından kuruldu. Öğretmen, iki eşeğinin sırtına heybelerle onlarca kitap yükleyip köy köy gezerek çocuklara okuma sevgisi aşılıyor."],
+                  "images": ["assets/months/eylul/selen-biblioburro.jpg"]
+                },
+                {
+                  "type": "place",
+                  "title": "Kenya Deve Kütüphanesi – Kenya",
+                  "paragraphs": ["Çölün ortasındaki göçebe kabilelere kitap ulaştırmak için develer kullanılır. Develerin sırtına yüklenen çadırlar ve kitaplar sayesinde göçebe çocuklar çölün ortasında kurulan geçici kütüphanelerde kitap okuma fırsatı bulur."],
+                  "images": ["assets/months/eylul/selen-kenya.jpg"]
+                }
+              ]
+            },
+            {
+              "title": "Dünyanın En İlginç Kütüphaneleri",
+              "student": "İrem Fillikçioğlu",
+              "grade": "5/A",
+              "blocks": [
+                {
+                  "type": "place",
+                  "title": "Beitou Halk Kütüphanesi – Tayvan",
+                  "paragraphs": ["Dünyanın en yeşil kütüphanesi denebilecek Tayvan’daki Beitou Halk Kütüphanesinin çatısı eğimli yapılmış ki hem nemi tutsun hem de yağmur suları gri atık su toplama noktasına aksın ve bu su bitkileri sulamak veya tuvaletler için kullanılabilsin. Tepesindeki fotovoltaik panellerle aynı zamanda kendi güneş enerjisini depolayan bu kütüphane, enerji verimliliğini öne çıkaracak şekilde dizayn edilmiş."],
+                  "images": ["assets/months/eylul/irem-beitou.jpg"]
+                },
+                {
+                  "type": "place",
+                  "title": "Jose Vasconcelos Kütüphanesi – Meksika",
+                  "paragraphs": ["Tamamıyla beton ve camdan oluşan bu kütüphanede sanki raflar havada uçuşuyor gibi tasarlanmış. Ayrıca kütüphanenin ortasında kocaman bir balina iskeleti de var."],
+                  "images": ["assets/months/eylul/irem-vasconcelos.jpg"]
+                },
+                {
+                  "type": "place",
+                  "title": "Admont Kütüphanesi – Avusturya",
+                  "paragraphs": ["Dünyanın en güzel kütüphanelerinden birisi olan Admont Kütüphanesi, aynı zamanda dünyanın en büyük ikinci manastır kütüphanesi. 200.000 üzerinde kitap olan bu kütüphane 18. yüzyılda Barok stilinde yapılmış. İnsanın bilgiye ulaşmasının evrelerini gösteren tavan freskoları ise tam anlamıyla muhteşem."],
+                  "images": ["assets/months/eylul/irem-admont.jpg"]
+                }
+              ]
+            },
+            {
+              "title": "Dünyanın En İlginç Kütüphaneleri",
+              "student": "Aziz Kaan Öter",
+              "grade": "5/C",
+              "blocks": [
+                {
+                  "type": "place",
+                  "title": "Mafra Sarayı Kütüphanesi (Mafra, Portekiz)",
+                  "paragraphs": [
+                    "18. yüzyılda inşa edilen Mafra Sarayı’nın kalbinde yer alan bu salon; 88 metrelik görkemli uzunluğu, pembe ve gri tonlardaki mermer zemini ve Rokoko tarzı oymalı ahşap raflarıyla ilk bakışta klasik bir saray kütüphanesini andırır. Ancak burayı dünya üzerindeki tüm kütüphanelerden ayıran ve adeta bir masal atmosferine büründüren asıl detay, kütüphanenin kadim koruyucularıdır: Burada yaşayan gerçek bir yarasa kolonisi.",
+                    "Kütüphanedeki 36 binden fazla paha biçilmez deri ciltli tarihi eseri korumak için hiçbir kimyasal madde kullanılmaz. Gündüzleri rafların ardındaki oyuklarda ve kornişlerde uyuyan küçük yarasalar, hava kararıp salon kapıları kapandığında serbestçe uçuşarak rafların arasında devreye çıkar. Gece boyunca ahşap mobilyalara ve eski kâğıtlara zarar veren güve ve böcekleri avlarlar. Sabah olduğunda ise görevliler rafları örten özel deri örtüleri temizler ve kütüphane yeni güne uyanır. Mafra; doğanın kusursuz döngüsüyle insan aklının ortaya koyduğu yazılı mirasın yüzyıllardır iç içe yaşadığı, yaşayan bir ekosistemdir."
+                  ],
+                  "images": ["assets/months/eylul/aziz-mafra.jpg"]
+                },
+                {
+                  "type": "place",
+                  "title": "Chinguetti Çöl Kütüphaneleri (Sahra Çölü, Moritanya)",
+                  "paragraphs": [
+                    "Sahra Çölü’nün sonsuz kum tepeleri arasında kaybolan kadim Chinguetti kenti yüzyıllar önce bilginlerin, astronomların ve kervanların buluştuğu parlak bir ilim vahasıydı. Bugün kumların yavaş yavaş yuttuğu bu ıssız kasabada, dünyanın en dokunaklı ve kırılgan kütüphaneleri yaşam mücadelesi veriyor.",
+                    "Burada görkemli tavanlar veya mermer sütunlar göremezsiniz; yalnızca çölün yakıcı sıcağına direnen, toprak zeminli ve kerpiçten örülmüş mütevazı taş odalar vardır. Yerel aileler, 9 ve 10. yüzyıldan kalma ceylan derisi parşömenlere altın ve kömür mürekkebiyle yazılmış astronomi haritalarını, tıp risalelerini ve şiirleri nesillerdir korumaktadır. Çölleşme bu mirası her geçen gün tehdit etse de o küçük taş odalarda yükselen kuru parşömen kokusu, bilginin gücünü ve insanın zamana karşı direncini fısıldar."
+                  ],
+                  "images": ["assets/months/eylul/aziz-chinguetti.png"]
+                },
+                {
+                  "type": "place",
+                  "title": "Vennesla Kütüphanesi ve Kültür Merkezi (Vennesla, Norveç)",
+                  "paragraphs": [
+                    "Norveç’in sakin bir kasabasında yer alan bu kütüphane, kapısından adım attığınız an sizi sıcak ve organik bir kucaklamayla karşılar. Dışarıdan tipik bir İskandinav sadeliğine sahip olan yapının asıl büyüsü, dev bir balinanın göğüs kafesini andıran lamine ahşap kaburga kirişleridir.",
+                    "Bu ahşap kirişler, tavandan zarif kavislerle yere doğru inerek hem kitap raflarına hem havalandırma kanallarına hem de rahat oturma alanlarına dönüşür. Kaburgaların arasındaki kıvrımlara yerleştirilmiş minderli okuma köşeleri, ziyaretçilere hem büyük bir katedralin ferahlığını hem de dış dünyadan tamamen kopabilecekleri korunaklı bir koza hissini verir. Norveç’in dondurucu ve karanlık kış günlerinde, açık renkli ahşabın sakinleştirici dokusu mekanı ruhani bir sığınağa çevirir."
+                  ],
+                  "images": ["assets/months/eylul/aziz-vennesla.jpg"]
+                },
+                {
+                  "type": "place",
+                  "title": "Wiblingen Manastırı Kütüphanesi (Ulm, Almanya)",
+                  "paragraphs": ["Almanya'daki Wiblingen Manastırı Kütüphanesi, Rokoko sanatının insan algısıyla oynadığı en büyüleyici optik illüzyon mekanlarından biridir. 1744'te tamamlanan bu salon, ziyaretçisini gerçeklikle yanılsama arasında felsefi bir sorgulamaya çeker."],
+                  "images": ["assets/months/eylul/aziz-wiblingen.jpg"]
+                },
+                {
+                  "type": "place",
+                  "title": "Selexyz Dominicanen (Maastricht, Hollanda)",
+                  "paragraphs": ["Terk edilmiş tarihi bir mekanın bilgiyle yeniden hayat bulmasının dünyadaki en çarpıcı örneği Maastricht’tedir. 1294 yılında inşa edilen bu gotik kilise, 1794'te kapatıldıktan sonra iki asır boyunca bisiklet parkı, belediye deposu ve hatta yılan balığı tesisi olarak kullanılarak kaderine terk edilmiştir."],
+                  "images": ["assets/months/eylul/aziz-selexyz-1.jpg", "assets/months/eylul/aziz-selexyz-2.jpg"]
+                }
+              ]
+            },
+            {
+              "title": "Dünyanın En Sıra Dışı Kütüphaneleri",
+              "student": "Deniz Hüseyin Baykal",
+              "grade": "5/C",
+              "blocks": [
+                {
+                  "type": "place",
+                  "title": "Tianjin Binhai Kütüphanesi (Çin)",
+                  "paragraphs": ["Tasarımı çok değişiktir, \"göz\" lakabıyla anılır."],
+                  "images": ["assets/months/eylul/deniz-tianjin.jpg"]
+                },
+                {
+                  "type": "place",
+                  "title": "Liyuan Kütüphanesi (Pekin, Çin)",
+                  "paragraphs": ["Nehir kenarında kurulmuştur. Binanın dış cephesi bölgeden toplanan dallarla ve çalı ile kaplıdır."],
+                  "images": ["assets/months/eylul/deniz-liyuan.jpg"]
+                },
+                {
+                  "type": "place",
+                  "title": "Joanina Kütüphanesi",
+                  "paragraphs": ["500 yıllık bir geçmişe sahiptir. Gece nöbet tutan yarasalar vardır; yarasalar geceleri salınır ve kitaplara zarar verebilecek böcekleri avlarlar."],
+                  "images": ["assets/months/eylul/deniz-joanina.jpg"]
+                }
+              ]
+            },
+            {
+              "title": "Dünyanın En İlginç Kütüphaneleri",
+              "student": "Dora Oraltay",
+              "grade": "5/A",
+              "blocks": [
+                {
+                  "type": "place",
+                  "title": "İskenderiye Kütüphanesi (Mısır)",
+                  "paragraphs": ["Antik Çağ’ın en büyük kütüphanesidir. O dönemde Mısır limanına yanaşan her gemideki kitaplara el konulur, kopyası çıkarılıp aslı kütüphanede saklanırdı."],
+                  "images": ["assets/months/eylul/dora-iskenderiye.jpg"]
+                },
+                {
+                  "type": "place",
+                  "title": "Shengshan Yüzen Kütüphanesi (Çin)",
+                  "paragraphs": ["Teknelere kurulan bu gezici kütüphane, adalar arasında dolaşarak karada kütüphanesi olmayan çocuklara kitap götürür."],
+                  "images": ["assets/months/eylul/dora-shengshan.jpg"]
+                },
+                {
+                  "type": "place",
+                  "title": "Siyah Elmas / Kraliyet Kütüphanesi (Danimarka)",
+                  "paragraphs": ["Kopenhag'da bulunan bina, tamamen siyah mermer ve camdan yapılmıştır. Gün ışığında dev bir pırlanta gibi parladığı için bu adı almıştır."],
+                  "images": ["assets/months/eylul/dora-siyah-elmas.jpg"]
+                }
+              ]
+            },
+            {
+              "title": "İlginç Kütüphane: Beinecke",
+              "student": "Marisa Maykop",
+              "grade": "5/C",
+              "blocks": [
+                {
+                  "type": "place",
+                  "title": "Beinecke Kütüphanesi (ABD)",
+                  "paragraphs": ["ABD’de Yale Üniversitesinde bulunan kütüphanenin en garip özelliği duvarlarının mermerden olması. Mermer paneller güneş ışığını süzüyor ve içerideki nadir kitapları korumaya yardımcı oluyor. Ortada da camla çevrili dev bir kitap kulesi var."],
+                  "images": ["assets/months/eylul/marisa-beinecke-1.jpg", "assets/months/eylul/marisa-beinecke-2.jpg"]
+                }
+              ]
+            },
+            {
+              "title": "Dünyanın Tarihi 5 Kütüphanesi",
+              "student": "Poyraz Altunay",
+              "grade": "5/A",
+              "blocks": [
+                {
+                  "type": "place",
+                  "title": "1. Asurbanipal Kütüphanesi",
+                  "meta": "Nerede? Ninova, Mezopotamya — günümüzde Irak.",
+                  "paragraphs": ["MÖ 7. yüzyılda kurulmuştur. Dünyanın bilinen en eski sistemli kütüphanelerinden biridir. 30.000'den fazla kil tablet ve parça bulunmuştur. Tabletlerde çivi yazısıyla önemli bilgiler yer alır. Gılgamış Destanı'nın bilinen önemli tabletleri burada bulunmuştur."],
+                  "images": ["assets/months/eylul/poyraz-asurbanipal.png"]
+                },
+                {
+                  "type": "place",
+                  "title": "2. İskenderiye Kütüphanesi",
+                  "meta": "Nerede? İskenderiye, Mısır.",
+                  "paragraphs": ["Antik Çağ'ın en ünlü bilgi merkezlerinden biriydi. Çok sayıda papirüs eserinin toplandığı bilinir. Dünyanın farklı yerlerinden bilginleri ve eserleri çekmiştir. Antik dünyanın bilim ve kültür tarihinin önemli sembollerinden biridir."],
+                  "images": ["assets/months/eylul/poyraz-iskenderiye.jpg"]
+                },
+                {
+                  "type": "place",
+                  "title": "3. Celsus Kütüphanesi",
+                  "meta": "Nerede? Efes, Selçuk, İzmir — Türkiye.",
+                  "paragraphs": ["Roma döneminde yapılmıştır. Yaklaşık MS 135 yılında tamamlanmıştır. Roma Dönemi’nin önemli kütüphanelerinden biridir. Günümüzde görkemli ön cephesi hâlâ ayaktadır. Efes Antik Kenti'nin en önemli yapılarından biridir."],
+                  "images": ["assets/months/eylul/poyraz-celsus.png"]
+                },
+                {
+                  "type": "place",
+                  "title": "4. El-Karaviyyin Kütüphanesi",
+                  "meta": "Nerede? Fes, Fas.",
+                  "paragraphs": ["Kökenleri Orta Çağ'a kadar uzanır. İlk özel kütüphane yapısının 1349'da eklendiği belirtilir. Karaviyyin Camisi ve eğitim merkeziyle bağlantılıdır. Çok değerli eski el yazmalarını korumuştur. Tarihi kütüphane günümüzde de kültürel miras olarak önem taşır."],
+                  "images": ["assets/months/eylul/poyraz-karaviyyin-1.jpg", "assets/months/eylul/poyraz-karaviyyin-2.jpg"]
+                },
+                {
+                  "type": "place",
+                  "title": "5. Bodleian Kütüphanesi",
+                  "meta": "Nerede? Oxford, İngiltere.",
+                  "paragraphs": ["Avrupa'nın en eski kütüphanelerinden biridir. 1602'de araştırmacılara açılmıştır. İçindeki Duke Humfrey's Library'nin geçmişi 15. yüzyıla uzanır. Tarihi binaları Orta Çağ'dan kalan mimari özellikler taşır. Günümüzde milyonlarca basılı eseri barındıran büyük bir kütüphane sisteminin parçasıdır."],
+                  "images": ["assets/months/eylul/poyraz-bodleian-1.jpg", "assets/months/eylul/poyraz-bodleian-2.jpg"]
+                }
+              ]
+            },
+            {
+              "title": "Kütüphaneler — Görsel Sunum",
+              "student": "Mert Tanış",
+              "grade": "",
+              "blocks": [
+                {
+                  "type": "text",
+                  "text": "Kütüphanelerin oluşumu ve dünyadan öne çıkan tarihi ile modern kütüphane örneklerini içeren görsel slayt sunumu (detaylı okumak için görsellere tıklayarak büyütebilirsiniz):"
+                },
+                {
+                  "type": "gallery",
+                  "columns": 2,
+                  "images": [
+                    { "src": "assets/months/eylul/merttanis-1-kapak.jpg", "caption": "Kütüphaneler — Kapak" },
+                    { "src": "assets/months/eylul/merttanis-2-olustu.jpg", "caption": "Kütüphaneler Nasıl Oluştu?" },
+                    { "src": "assets/months/eylul/merttanis-3-admont.jpg", "caption": "Admont Manastırı Kütüphanesi" },
+                    { "src": "assets/months/eylul/merttanis-4-trinity.jpg", "caption": "Trinity College Kütüphanesi" },
+                    { "src": "assets/months/eylul/merttanis-5-bodleian.jpg", "caption": "Bodleian Kütüphanesi" },
+                    { "src": "assets/months/eylul/merttanis-6-tianjin.jpg", "caption": "Tianjin Binhai Kütüphanesi" },
+                    { "src": "assets/months/eylul/merttanis-7-stuttgart.jpg", "caption": "Stuttgart Şehir Kütüphanesi" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ayin-film-incelemesi",
+      "navLabel": "Film İncelemesi",
+      "title": "Ayın Film İncelemesi: Ters Yüz 1 ve 2",
+      "banner": {
+        "style": "botanical",
+        "eyebrow": "Ayın Film İncelemesi",
+        "title": "TERS YÜZ 1–2",
+        "subtitle": "Duygularımızın Kaptan Köşkünde Bir Gezinti"
+      },
+      "blocks": [
+        {
+          "type": "film_review",
+          "title": "Duygularımızın Kaptan Köşkünde Bir Gezinti: Ters Yüz 1 ve 2",
+          "intro": [
+            "Hiç durup düşündünüz mü: Kafamızın içinde gerçekte neler oluyor? Birdenbire öfkelendiğimizde, anlamsızca duygusallaştığımızda ya da içimizi sebepsiz bir heyecan kapladığında kumanda masasının başında kim oturuyor?",
+            "Pixar’ın sinema dünyasına kazandırdığı en dâhiyane yapımlardan biri olan *Ters Yüz (Inside Out)*, bizleri 11 yaşındaki Riley’nin zihin kontrol merkezine davet ettiğinde büyülü bir yolculuk başlamıştı. Neşe, Üzüntü, Öfke, Korku ve Tiksinti… İlk filmde, hayatın sadece neşeden ibaret olmadığını; büyümenin, olgunlaşmanın ve hatta mutlu kalabilmenin yolunun bazen üzüntüyü kabullenmekten geçtiğini derin ve içten bir hikâyeyle öğrenmiştik.",
+            "Aradan yıllar geçti ve *Ters Yüz 2* ile Riley büyüdü, ergenlik çağının o çalkantılı sularına yelken açtı. Ancak bu yeni dönem, zihin kontrol merkezine yepyeni misafirler getirdi: Kaygı (Anxiety), Gıpta/Kıskançlık (Envy), Utanç (Embarrassment) ve Bıkkınlık (Ennui)! Özellikle zihnin kontrolünü tamamen eline almaya çalışan Kaygı, büyüme sancıları çeken her gencin ve hatta yetişkinin kendi hayatından bir parça bulacağı harika bir psikolojik aynaya dönüştü.",
+            "Peki, bu iki film bize duygularımızı bastırmak yerine onları kucaklamayı nasıl öğretiyor? Kendi zihinsel adalarımızı kurarken hangi duygumuzun rehberliğine güvenmeliyiz? Arkanıza yaslanın! Duygularınızın rehberliğinde hazırladığımız *Ters Yüz 1 & 2* film incelememiz başlıyor."
+          ],
+          "posters": [
+            {
+              "src": "assets/months/eylul/film-ters-yuz-1.jpg",
+              "caption": "Ters Yüz 1 — Öğrenci İnceleme Afişi (tam boy görmek için tıklayın)",
+              "fullWidth": false
+            },
+            {
+              "src": "assets/months/eylul/film-ters-yuz-2a.jpg",
+              "caption": "Ters Yüz 2 (Inside Out 2) — Film Künyesi ve Konusu",
+              "fullWidth": true
+            },
+            {
+              "src": "assets/months/eylul/film-ters-yuz-2b.jpg",
+              "caption": "Zihindeki Duygular: Eski ve Yeni Ekip & Filmin Altın Mesajı",
+              "fullWidth": true
+            }
+          ],
+          "student": "Esila Su Budak & Şevval Halıcı",
+          "grade": "7/A"
+        }
+      ]
+    }
+  ]
+}

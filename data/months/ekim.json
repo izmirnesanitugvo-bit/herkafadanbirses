@@ -1,0 +1,672 @@
+{
+  "id": "ekim",
+  "label": "Ekim",
+  "title": "Ekim Ayı — Cumhuriyetin 103. Yılı Özel Sayısı",
+  "subtitle": "Cumhuriyet Şiirleri • Cumhuriyetin İlkleri • Ayın Yazarı: İlber Ortaylı • Atatürk 1881-1919",
+  "themeStyle": "grid-red",
+  "sections": [
+    {
+      "id": "cumhuriyet-siirleri",
+      "navLabel": "Cumhuriyet Şiirleri",
+      "title": "Cumhuriyet Şiirleri",
+      "banner": {
+        "style": "grid-red",
+        "eyebrow": "29 Ekim Özel",
+        "title": "CUMHURİYET ŞİİRLERİ",
+        "subtitle": "Geleceğin Kalemlerinden Cumhuriyetin 103. Yılına"
+      },
+      "blocks": [
+        {
+          "type": "intro",
+          "eyebrow": "Özel Bölüm",
+          "title": "Geleceğin Kalemlerinden Cumhuriyet Şiirleri",
+          "paragraphs": [
+            "Cumhuriyet; bağımsızlığa duyulan sonsuz bir sevda, aydınlık yarınlara cesaretle atılmış tarihi bir adımdır. Gazi Mustafa Kemal Atatürk’ün \"Cumhuriyeti biz kurduk, onu yaşatacak ve yükseltecek olan sizlersiniz\" diyerek gençlere ve çocuklara emanet ettiği bu büyük miras, her 29 Ekim’de ilk günkü coşku ve minnetle yeniden filizlenir.",
+            "Bu özel bölümde, Cumhuriyetin ışığını yüreğinde taşıyan öğrencilerimizin duygu dolu kaleme aldığı şiirleri bir araya getirdik. Küçük şairlerimiz; özgürlüğü, vatan sevgisini, Atatürk’e olan minnetlerini ve yarınlara dair umutlarını kendi mısralarıyla kâğıda döktüler. Kimi zaman bir bayrak rüzgârı estirdiler satır aralarında, kimi zaman da gururla çarpan kalplerinin sesini bizlere duyurdular.",
+            "Sizleri, geleceğimizin teminatı olan çocuklarımızın gözünden ve kalbinden süzülen bu içten 29 Ekim şiirleriyle baş başa bırakıyoruz. Şiirlerin her dizesinde aynı gururu paylaşmak ve Cumhuriyet ateşini hep birlikte harlamak dileğiyle..."
+          ],
+          "highlight": "Cumhuriyetimizin 103. yılı kutlu olsun!"
+        },
+        {
+          "type": "poem_grid",
+          "poems": [
+            {
+              "title": "CUMHURİYET BİZİMLE GÜZEL",
+              "stanzas": [
+                [
+                  "Atlatması zor değil miydi,",
+                  "O kara günleri.",
+                  "Savaş yıllarca sürmedi mi,",
+                  "İşte bu yüzden, cumhuriyet bizimle güzel!"
+                ],
+                [
+                  "Yüz binlerce kişilik ordular,",
+                  "Toplar, tüfekler, tanklar,",
+                  "İşlemedi Mehmetçiğimize,",
+                  "Birkaç düzinelik ordumuz, karşı geldi on binlere.",
+                  "İşte bu yüzden, cumhuriyet bizimle güzel!"
+                ],
+                [
+                  "Biz seçmedik mi milletvekillerini,",
+                  "Biz seçmedik mi cumhurbaşkanını,",
+                  "Biz bilmedik mi ülkeyi en iyi kimin yöneteceğini,",
+                  "İşte bu yüzden, cumhuriyet bizimle güzel!"
+                ]
+              ],
+              "student": "Erdem Sevim",
+              "grade": "6/A"
+            },
+            {
+              "title": "CUMHURİYET",
+              "stanzas": [
+                [
+                  "Cumhuriyettir en güzel değerimiz,",
+                  "Varlığıyla anlamlıdır hediyemiz,",
+                  "Eşitliğin, özgürlüğün, adaletin,",
+                  "En güzel yansımasıdır hürriyetin."
+                ],
+                [
+                  "Cumhuriyettir en güzel değerimiz,",
+                  "Çocukluktan başlar hikayemiz,",
+                  "En güzel adımları atar,",
+                  "Atatürk'ün izinde aydınlığa koşar."
+                ],
+                [
+                  "Cumhuriyettir en güzel değerimiz,",
+                  "Daima seninledir düşüncemiz,",
+                  "İşte bu yüzden Türk genci,",
+                  "Sonsuza kadar koru Cumhuriyeti."
+                ]
+              ],
+              "student": "Alinda Özümit",
+              "grade": "6/A"
+            },
+            {
+              "title": "CUMHURİYETİN KÖKLERİ",
+              "stanzas": [
+                [
+                  "Cumhuriyet bir ağaç gibidir,",
+                  "Gökyüzüne uzanan.",
+                  "Değerlerimizdir kökleri,",
+                  "Onu sımsıkı bağlayan."
+                ],
+                [
+                  "Millî egemenlik, eşitlik, özgürlük…",
+                  "Yaprakları gibidir cumhuriyetin.",
+                  "Ağaç yaprağıyla güzel ya,",
+                  "Cumhuriyet, değerleriyle güzeldir."
+                ],
+                [
+                  "Kökü olmadan eksiktir ağaç,",
+                  "Yaprakları olmadan alamaz nefes,",
+                  "Cumhuriyet de tıpkı bir ağaç gibi,",
+                  "Değerlerimizle güçlenir ve yaşar!"
+                ]
+              ],
+              "student": "Zeynep Sena Bolatoğlu",
+              "grade": "6/A"
+            },
+            {
+              "title": "GÜCÜMÜZ CUMHURİYET",
+              "stanzas": [
+                [
+                  "Bir milleti uyandırdık karanlık günlerden,",
+                  "Kırdı zincirlerimizi, bıraktık saltanatı,",
+                  "Egemenlik kayıtsız şartsız milletindir dedik hep bir ağızdan,",
+                  "Bizim gücümüz Cumhuriyettir!"
+                ],
+                [
+                  "7’den 70’e hepimiz bir amaç uğurunda,",
+                  "Bir milletin kaderini yazdık.",
+                  "İlim ve bilim ışığında,",
+                  "Bizim gücümüz Cumhuriyettir!"
+                ],
+                [
+                  "Bize emanettir bu cennet vatan,",
+                  "Durmadan çalışır, layık olmaya çalışırız ona.",
+                  "Başımız dik, yüzümüz geleceğe dönük,",
+                  "Bizim gücümüz Cumhuriyettir!"
+                ]
+              ],
+              "student": "Atlas Kılınç",
+              "grade": "7/A"
+            },
+            {
+              "title": "CUMHURİYET",
+              "stanzas": [
+                [
+                  "Cumhuriyet dediler hep,",
+                  "O idi bizi biz yapan.",
+                  "Umutlara yokken sebep,",
+                  "Bir vatanı bağlayan."
+                ],
+                [
+                  "Vatan batıyordu derinlere,",
+                  "Günden güne en dibe.",
+                  "Bi' çift mavi göz geldi,",
+                  "Önder oldu bu millete."
+                ],
+                [
+                  "Şimdi rengarenkse parklar,",
+                  "Koşup oynuyorsa çocuklar,",
+                  "Aydınlıksa yarınlar,",
+                  "Sebebi Cumhuriyet."
+                ],
+                [
+                  "Özgürlük ise andımız,",
+                  "İstiklal ise marşımız,",
+                  "Mutlu ise yaşamımız,",
+                  "Yaşasın Cumhuriyet!"
+                ]
+              ],
+              "student": "Aylin Nilüfer Pirim",
+              "grade": "7/B"
+            },
+            {
+              "title": "CUMHURİYET VATANI",
+              "stanzas": [
+                [
+                  "Atamızdan bize kalan en güzel miras,",
+                  "Ele ele verince aşılır her zorluk,",
+                  "Cumhuriyetle güçlüdür bu güzel yurt,",
+                  "Adaletle birlikle gelişir."
+                ],
+                [
+                  "Özgürlük yolunda yürürüz yılmadan,",
+                  "Birlik olunca kimse yıkamaz bizi.",
+                  "Değerlerimize sahip çıktıkça her zaman,",
+                  "Geleceğe umutla bakar gözlerimiz."
+                ]
+              ],
+              "student": "İrem Naz Oğuz",
+              "grade": "7/B"
+            },
+            {
+              "title": "CUMHURİYET SEVGİSİ",
+              "stanzas": [
+                [
+                  "Atatürk'ten armağan,",
+                  "En güzel emanet bize.",
+                  "Özgürlük, adalet, eşitlik,",
+                  "Değer katar her günümüze."
+                ],
+                [
+                  "Egemenlik milletin,",
+                  "Birlik kardeşlik demek.",
+                  "Cumhuriyet en büyük",
+                  "Gururumuz bu yürek!"
+                ]
+              ],
+              "student": "Beliz Bade Tunçel",
+              "grade": "7/B"
+            },
+            {
+              "title": "CUMHURİYET DEĞERLERİMİZLE GÜÇLÜDÜR",
+              "stanzas": [
+                [
+                  "Cumhuriyet bizim en büyük değerimiz,",
+                  "Özgürlükle parlar güzel ülkemiz.",
+                  "Eşitlik, adalet yolumuzu aydınlatır,",
+                  "Birlik olan millet her zorluğu aşar."
+                ],
+                [
+                  "Atatürk'ten bize en güzel armağan,",
+                  "Cumhuriyet ışığı hiç sönmez bir zaman.",
+                  "Bilimle, emekle yükselir vatanımız,",
+                  "Değerlerimizle güçlüdür Cumhuriyet'imiz!"
+                ]
+              ],
+              "student": "Defne Nazlı Dirilenoğlu",
+              "grade": "7/A"
+            },
+            {
+              "title": "CUMHURİYET",
+              "stanzas": [
+                [
+                  "Yüzyıllarca kölelik,",
+                  "Türk'ü hiç sarsamadı.",
+                  "İstiklal aşkı kalpte,",
+                  "Bir an bile durmadı."
+                ],
+                [
+                  "Kükredi aslan gibi,",
+                  "Atıldı ileriye.",
+                  "Esaret zincirini,",
+                  "Fırlattı geriye!"
+                ],
+                [
+                  "Açtı hür ufukları,",
+                  "Bize Ulu Önder.",
+                  "Bugün yirmi dokuz Ekim,",
+                  "Kalpler coşkuyla titrer!"
+                ]
+              ],
+              "student": "Pera Koyuncuoğlu",
+              "grade": "7/B"
+            },
+            {
+              "title": "CUMHURİYET",
+              "stanzas": [
+                [
+                  "Bayraklar asıldı, bugün bayram,",
+                  "Her yer kırmızı, her yerde sevinç var.",
+                  "Atatürk'ün kurduğu Cumhuriyet'le,",
+                  "Yüreğimde kocaman bir gurur var."
+                ],
+                [
+                  "Çalışacağım, okuyacağım,",
+                  "Bilimle ülkeme destek olacağım,",
+                  "Sözüm söz Ata’m, sen rahat uyu,",
+                  "Cumhuriyet'imi hep yaşatacağım."
+                ]
+              ],
+              "student": "Arda Kaptan",
+              "grade": "6/A"
+            },
+            {
+              "title": "CUMHURİYETİN GÜCÜ",
+              "stanzas": [
+                [
+                  "Yüz üç yıldır meşalesi,",
+                  "Işığını saçıyor.",
+                  "Cumhuriyetin değerleri,",
+                  "Her güne umut veriyor."
+                ],
+                [
+                  "Eşitlik, adalet, hürriyet,",
+                  "Cumhuriyetten aldığımız miras.",
+                  "Bu millet özgürce yaşıyor,",
+                  "Kimseye boyun eğmiyor."
+                ],
+                [
+                  "Atalarımızın açtığı yolda yürüyoruz,",
+                  "Işık dolu bir geleceğe doğru.",
+                  "Atalarımızın emanet ettiği gibi bize,",
+                  "Emanet edeceğiz cumhuriyeti gelecek nesillere."
+                ],
+                [
+                  "Bu millet dimdik ayakta duruyor,",
+                  "Cumhuriyetin gücünün farkında ilerliyor,",
+                  "Ay yıldızlı sancak söz konusu olunca",
+                  "Tüm Türkiye seferber oluyor."
+                ]
+              ],
+              "student": "Metehan Çoban",
+              "grade": "7/B"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cumhuriyetin-ilkleri",
+      "navLabel": "Ayın Araştırması",
+      "title": "Cumhuriyetin İlkleri",
+      "banner": {
+        "style": "grid-red",
+        "eyebrow": "Ayın Araştırması",
+        "title": "CUMHURİYETİN İLKLERİ",
+        "subtitle": "Cumhuriyetin öncü adımları ve öncü kadınları"
+      },
+      "blocks": [
+        {
+          "type": "research_collection",
+          "entries": [
+            {
+              "title": "Cumhuriyetin İlkleri ve Kadın İlkleri",
+              "student": "Toprak Tekman",
+              "grade": "5/B",
+              "blocks": [
+                {
+                  "type": "heading",
+                  "text": "Ekonomi, Sanayi ve Ulaşım"
+                },
+                {
+                  "type": "bullets",
+                  "items": [
+                    "**İlk ulusal banka:** Türkiye İş Bankası (26 Ağustos 1924)",
+                    "**İlk şeker fabrikası:** Alpullu Şeker Fabrikası (üretimi ilk tamamlayan, 1926) – Uşak Şeker Fabrikası (temeli ilk atılan)",
+                    "**İlk yerli uçak:** Vecihi Hürkuş tarafından üretilen Vecihi K-VI (İlk uçuş: 28 Ocak 1925)"
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Devlet, Hukuk ve Siyaset"
+                },
+                {
+                  "type": "bullets",
+                  "items": [
+                    "**İlk cumhurbaşkanı:** Mustafa Kemal Atatürk (29 Ekim 1923)",
+                    "**İlk başbakan:** İsmet İnönü",
+                    "**İlk TBMM başkanı:** Ali Fethi Okyar"
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Cumhuriyetin Kadın İlkleri"
+                },
+                {
+                  "type": "profile_card",
+                  "name": "Sabiha Gökçen",
+                  "role": "İlk kadın askeri pilot",
+                  "image": "assets/months/ekim/kadin-sabiha-gokcen.jpg",
+                  "text": "Türkiye Cumhuriyeti'nin ilk kadın askeri pilotu olarak havacılık tarihinde yer aldı."
+                },
+                {
+                  "type": "profile_card",
+                  "name": "Gül Esin",
+                  "role": "İlk kadın muhtar",
+                  "image": "assets/months/ekim/kadin-gul-esin.jpg",
+                  "text": "1933 yılında Aydın'ın Demircidere köyünde (bugünkü Karpuzlu) muhtar seçildi."
+                },
+                {
+                  "type": "profile_card",
+                  "name": "Fatma Müfide İlhan",
+                  "role": "İlk kadın il belediye başkanı",
+                  "image": "assets/months/ekim/kadin-fatma-mufide-ilhan.jpg",
+                  "text": "1950 yılında Mersin Belediye Başkanı seçildi."
+                },
+                {
+                  "type": "profile_card",
+                  "name": "Sabiha Gürayman",
+                  "role": "İlk kadın inşaat mühendislerinden",
+                  "image": "assets/months/ekim/kadin-sabiha-gurayman.jpg",
+                  "text": "1933 yılında Yüksek Mühendis Mektebinden mezun oldu."
+                },
+                {
+                  "type": "profile_card",
+                  "name": "Türkan Akyol",
+                  "role": "İlk kadın bakan",
+                  "image": "assets/months/ekim/kadin-turkan-akyol.jpg",
+                  "text": "1971 yılında Sağlık ve Sosyal Yardım Bakanı olarak görev yaptı. Türkiye'nin ilk kadın rektörü olarak da anılır."
+                },
+                {
+                  "type": "profile_card",
+                  "name": "Safiye Ali",
+                  "role": "İlk kadın tıp doktoru",
+                  "image": "assets/months/ekim/kadin-safiye-ali.jpg",
+                  "text": "1920'li yılların başında hekimlik yapan öncü Türk kadınlarındandır. Tıp eğitimini Cumhuriyet'in ilanından önce tamamladığı için bu örnek, Cumhuriyet öncesinden gelen bir öncülüğü de temsil eder."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ayin-yazari",
+      "navLabel": "Ayın Yazarı",
+      "title": "Ayın Yazarı: İlber Ortaylı",
+      "banner": {
+        "style": "grid-red",
+        "eyebrow": "Ayın Yazarı",
+        "title": "İLBER ORTAYLI",
+        "subtitle": "Tarihçi, akademisyen ve yazar"
+      },
+      "blocks": [
+        {
+          "type": "author_spotlight",
+          "name": "Prof. Dr. İlber Ortaylı",
+          "years": "21 Mayıs 1947 – 13 Mart 2026",
+          "portrait": "assets/months/ekim/ilber-ortayli.jpg",
+          "lead": "Kırım Tatarı kökenli ünlü Türk tarihçi, akademisyen ve yazardır.",
+          "sections": [
+            {
+              "heading": "Hayatı ve Eğitimi",
+              "paragraphs": [
+                "21 Mayıs 1947'de Avusturya'nın Bregenz kentindeki bir mülteci kampında doğdu. 1965 yılında Ankara Atatürk Lisesinden mezun oldu. Ankara Üniversitesi Siyasal Bilgiler Fakültesi (1969) ile Ankara Üniversitesi Dil ve Tarih-Coğrafya Fakültesi Tarih Bölümü'nü bitirdi. Viyana Üniversitesinde Slavistik ve Orientalistik okudu.",
+                "Chicago Üniversitesi'nde Prof. Dr. Halil İnalcık ile yüksek lisans yaptı. Ankara Üniversitesi Siyasal Bilgiler Fakültesi'nde \"Tanzimat Sonrası Mahalli İdareler\" teziyle doktorasını aldı (1978). 1979 yılında \"Osmanlı İmparatorluğu'nda Alman Nüfuzu\" teziyle doçent, 1989 yılında profesör oldu. Prof. Dr. İlber Ortaylı, organ yetmezliği nedeniyle 13 Mart 2026 tarihinde İstanbul'da Koç Üniversitesi Hastanesi'nde 78 yaşında hayatını kaybetmiştir."
+              ]
+            },
+            {
+              "heading": "Akademik Kariyeri ve Görevleri",
+              "bullets": [
+                "1989-2002 yılları arasında Ankara Üniversitesi Siyasal Bilgiler Fakültesi'nde öğretim üyeliği ve bölüm başkanlığı yaptı.",
+                "Galatasaray Üniversitesi, Bilkent Üniversitesi, MEF Üniversitesi ve Medipol Üniversitesi gibi kurumlarda dersler verdi.",
+                "Viyana, Berlin, Paris, Princeton ve Moskova gibi dünyadaki pek çok prestijli üniversitede misafir profesörlük yaptı.",
+                "2005-2012 yılları arasında Topkapı Sarayı Müzesi Müdürü olarak görev yaptı."
+              ]
+            }
+          ],
+          "worksHeading": "En Çok Bilinen ve Popüler Eserleri",
+          "worksCards": [
+            {
+              "title": "Bir Ömür Nasıl Yaşanır?",
+              "cover": "assets/months/ekim/kitap-bir-omur-nasil-yasanir.jpg",
+              "description": "Hayatta doğru seçimler, kişisel gelişim ve rehber kitabı."
+            },
+            {
+              "title": "Gazi Mustafa Kemal Atatürk",
+              "cover": "assets/months/ekim/kitap-gazi-mustafa-kemal-ataturk.jpg",
+              "description": "Atatürk'ün hayatını, liderliğini ve dönemini tarihi perspektiften ele alan eseri."
+            },
+            {
+              "title": "Türklerin Tarihi (1-2)",
+              "cover": "assets/months/ekim/kitap-turklerin-tarihi.jpg",
+              "description": "Türk milletinin geniş tarihsel yolculuğu."
+            },
+            {
+              "title": "İmparatorluğun En Uzun Yüzyılı",
+              "cover": "assets/months/ekim/kitap-en-uzun-yuzyili.jpg",
+              "description": "Osmanlı İmparatorluğu'nun son 100 yılını inceleyen temel akademik çalışmalarından biri."
+            },
+            {
+              "title": "Yedi Tepe İstanbul",
+              "cover": "assets/months/ekim/kitap-yedi-tepe-istanbul.jpg",
+              "description": "İstanbul'un tarihini, mimarisini ve kültürel dokusunu anlattığı eseri."
+            },
+            {
+              "title": "Fatih Sultan Mehmed",
+              "cover": "assets/months/ekim/kitap-fatih-sultan-mehmed.jpg",
+              "description": "II. Mehmed'in hayatını ve fethettiği dünyayı konu alan eseri."
+            },
+            {
+              "title": "Cumhuriyet'in İlk Sabahı",
+              "cover": "assets/months/ekim/kitap-cumhuriyetin-ilk-sabahi.jpg",
+              "description": "Cumhuriyetin ilanına giden süreci ve ilk yılları işlediği kitabı."
+            },
+            {
+              "title": "İnsan Geleceğini Nasıl Kurar?",
+              "cover": "assets/months/ekim/kitap-insan-gelecegini-nasil-kurar.jpg",
+              "description": "Eğitim, tarih bilinci ve insan unsuru üzerine düşüncelerini paylaştığı kitabı."
+            },
+            {
+              "title": "Osmanlı İmparatorluğu'nda Alman Nüfuzu",
+              "cover": "assets/months/ekim/kitap-alman-nufuzu.jpg",
+              "description": "Doçentlik tezi olan ve Osmanlı-Alman ilişkilerini inceleyen akademik eseri."
+            },
+            {
+              "title": "İlber Ortaylı Seyahatnamesi (Eski Dünya Seyahatnamesi)",
+              "cover": "assets/months/ekim/kitap-seyahatname.jpg",
+              "description": "Dünyanın farklı coğrafyalarına dair gözlemlerini ve seyahat yazılarından oluşan kitabı."
+            }
+          ],
+          "student": "Eylül Kızmaz",
+          "grade": "5/B"
+        }
+      ]
+    },
+    {
+      "id": "genclere-tavsiyeler",
+      "navLabel": "Gençlere Tavsiyeler",
+      "title": "İlber Ortaylı’dan Gençlere Tavsiyeler",
+      "banner": {
+        "style": "grid-red",
+        "eyebrow": "Kitap Seçkisi",
+        "title": "İLBER ORTAYLI’DAN GENÇLERE TAVSİYELER",
+        "subtitle": "Bir Ömür Nasıl Yaşanır? kitabından 15 altın öğüt"
+      },
+      "blocks": [
+        {
+          "type": "qa_article",
+          "intro": [
+            "İlber Ortaylı’nın Yenal Bilgici ile gerçekleştirdiği söyleşi kitabı olan *Bir Ömür Nasıl Yaşanır?* özellikle 12-15 yaş aralığındaki ortaokul öğrencileri için hayatlarının bu ilk ve en kritik evresinde yön bulmalarını sağlayacak altın değerinde tavsiyeler sunmaktadır.",
+            "Bu yazıda; eğitim, kitap, sanat, kültür ve kişisel gelişim başlıkları altında ortaokul öğrencilerinin ufkunu açacak, onlara rehberlik edecek soru ve cevaplar yer almaktadır."
+          ],
+          "items": [
+            {
+              "number": 1,
+              "question": "Ortaokul yılları (12-15 yaş aralığı) geleceğimiz için neden bu kadar önemlidir?",
+              "speaker": "İlber Ortaylı",
+              "answer": "Hayatımız temel olarak dört döneme ayrılır ve ilk dönem 12-25 yaş arasıdır. Bu dönem, hayatın temelinin atıldığı, zihnin, hafızanın ve bedenin en verimli ve dinç olduğu zamandır. 25 yaşına kadar ne öğrenilirse, hangi kitaplar okunursa ve hangi alışkanlıklar kazanılırsa kalan ömürde o temel kullanılır; yaş ilerledikçe öğrenmek zorlaşır ve unutma hızlanır. Bu yüzden ortaokul yılları boşa harcanmamalı; okumak, spor yapmak ve dünyayı gözlemlemek için en iyi şekilde değerlendirilmelidir."
+            },
+            {
+              "number": 2,
+              "question": "Yabancı dil öğrenmeye ne zaman başlamalıyız ve tek bir dil bilmek yeterli midir?",
+              "speaker": "İlber Ortaylı",
+              "answer": "Dil öğreniminde 15 yaş kritik bir sınırdır. 15 yaşına kadar bir dilin grameri ve yapısı zihne tam anlamıyla yerleşmelidir; bu yaştan sonra öğrenmek çok daha zorlaşır. Ayrıca günümüz dünyasında tek bir yabancı dil (örneğin sadece İngilizce) bilmek yetersizdir. Kendini geliştirmek ve farklı dünyaların kapısını aralamak isteyen bir öğrencinin en az 2-3 dil öğrenmeyi hedeflemesi ve dillere tutkuyla yaklaşması gerekir."
+            },
+            {
+              "number": 3,
+              "question": "Arkadaş seçerken nelere dikkat etmeliyiz? Bize hangi anlamda katkı sağlayan insanlarla birlikte olmalıyız?",
+              "speaker": "İlber Ortaylı",
+              "answer": "Arkadaşlarımızı ve çevremizi özenle seçmeliyiz. Beynimize yeni pencereler açan, bize değer katan, görgümüzü ve dünyayı kavrayışımızı geliştiren insanlarla vakit geçirmeliyiz. İyi bir arkadaş; güvenilir, dürüst, ufak hesapları olmayan ve sorumluluk sahibi kişidir. Ayrıca arkadaşlarımızın illâ bizimle %100 aynı fikirde olması gerekmez; farklı görüşteki nitelikli insanlardan da çok şey öğrenilebilir."
+            },
+            {
+              "number": 4,
+              "question": "İlber Hoca'ya göre \"entelektüel\" kimdir? Bir ortaokul öğrencisi entelektüel olma yolunda ilk adımı nasıl atabilir?",
+              "speaker": "İlber Ortaylı",
+              "answer": "Entelektüel, \"üstüne vazife olmayan işlerle de ilgilenen kişidir\". Örneğin bir insan ileride mühendis ya da doktor olsa bile sadece kendi işiyle yetinmeyip tarihle, coğrafyayla, resimle veya müzikle ilgileniyorsa entelektüelleşir. Ortaokul öğrencileri de sadece okul dersleriyle sınırlı kalmamalı; merak edip başka alanlarda okumalar yapmalı, sanata ve toplumun dertlerine ilgi duymalıdır."
+            },
+            {
+              "number": 5,
+              "question": "En verimli ders çalışma ve okuma vakti ne zamandır? Nasıl not tutmalıyız?",
+              "speaker": "İlber Ortaylı",
+              "answer": "Zihnin boş, vücudun diri ve kafanın en dinç olduğu sabah saatlerinde yapılan okuma ve çalışma asla unutulmaz. Zihninizin verimini kat kat artırmak için sabahları notlar alarak çalışmalısınız. Not tutarken harita, fotoğraf ve kendi özet kâğıtlarınızı kullanmak, ardından bunları düzenli bir deftere geçirmek bilgiyi kalıcı hale getirir."
+            },
+            {
+              "number": 6,
+              "question": "Yaratıcı fikirler geliştirmek için neden bazen \"yalnız kalmayı\" öğrenmeliyiz?",
+              "speaker": "İlber Ortaylı",
+              "answer": "Derinlemesine düşünebilmenin ve yaratıcı işler ortaya koyabilmenin temel şartı yalnız kalmayı bilmektir. Sürekli kalabalıklar içinde yaşayan, tek başına hareket edemeyen insanların gözlem ve düşünce kabiliyeti eksik kalır. Kendi başınıza kaldığınızda zihninizi toplar, etrafı daha iyi gözlemler ve kendi fikirlerinizi üretmeyi öğrenirsiniz."
+            },
+            {
+              "number": 7,
+              "question": "Akıllı telefonlar ve internet dünyası düşünme becerimizi nasıl etkiliyor?",
+              "speaker": "İlber Ortaylı",
+              "answer": "Akıllı telefonlara aşırı bağımlı olmak zihni tembelleştirir ve kesintisiz düşünme sürecini bozar. İnternet üzerinde aranan her bilgi doğru olmadığı gibi, yüzeysel bilgiler insanın arama ve araştırma azmini öldürür. Telefonu gerektiğinde kenara bırakmayı başaran öğrenciler, daha derin düşünebilen ve gerçek kaynaklardan (kitaplar ve ansiklopediler) doğru bilgiye ulaşan kişiler olurlar."
+            },
+            {
+              "number": 8,
+              "question": "Roman ve klasik edebiyat eserleri okumak zihnimize nasıl bir katkı sağlar?",
+              "speaker": "İlber Ortaylı",
+              "answer": "Hikâye ve roman okumak insanı dinlendirirken aynı zamanda hafızayı açan en önemli zihinsel antrenmandır. Klasik edebiyat eserleri insana farklı duyguları, insan ilişkilerini ve toplum yapısını öğretir. Yüzümüzün ve bakışlarımızın derinleşmesi, ifadelerimizin rafine hale gelmesi okuduğumuz bu eserlerden etkilenmemizle doğrudan ilgilidir."
+            },
+            {
+              "number": 9,
+              "question": "Edebiyat ve roman okumak zihinsel gelişimimize nasıl bir katkı sağlar?",
+              "speaker": "İlber Ortaylı",
+              "answer": "Mesleki veya akademik okumaların haricinde edebi metinlere, özellikle klasik romanlara zaman ayırmak zihni dinlendiren ve hafızayı açan en etkili antrenmandır. Klasik romanlar insana farklı hayat tecrübelerini, insan ilişkilerini ve toplum dinamiklerini öğretir. Derinlikli edebi metinler okuyan bireylerin bakışları ve yüz ifadeleri rafine bir anlam kazanır."
+            },
+            {
+              "number": 10,
+              "question": "Bir şehri veya tarihi mekânı gezerken nasıl hareket etmeliyiz?",
+              "speaker": "İlber Ortaylı",
+              "answer": "Bir şehri gezmek emek ve disiplin ister. Gezeceğiniz yer hakkında gitmeden önce mutlaka okuma yapmalı, harita incelemelisiniz. Şehre vardığınızda ise araçlara bağımlı kalmayıp sokaklarda yürümeli, çarşıya-pazara girmeli ve halkın arasına karışmalısınız. Ayrıca gezilen yerlerle ilgili mutlaka kişisel bir seyahat defteri tutulmalıdır."
+            },
+            {
+              "number": 11,
+              "question": "Bir ortaokul öğrencisi neden harita okumayı ve çizebilmeyi öğrenmelidir?",
+              "speaker": "İlber Ortaylı",
+              "answer": "Coğrafya bilmeyen ve harita okuyamayan bir insanın aldığı eğitim eksiktir. Bir insanın aldığı eğitimin kalitesini ve düzeyini anlamak için ona boş bir harita çizdirmek veya harita üzerinde yer gösterilmesini istemek en iyi ölçüttür. Harita bilgisi, yaşadığımız dünyayı, tarihi ve olaylar arasındaki bağlantıları doğru kavramanın anahtarıdır."
+            },
+            {
+              "number": 12,
+              "question": "Gazi Mustafa Kemal Atatürk’ün başarısının arkasındaki en önemli çalışma alışkanlıkları nelerdir?",
+              "speaker": "İlber Ortaylı",
+              "answer": "Atatürk’ün başarısının temelinde askeri kurmay eğitiminin getirdiği disiplinin yanı sıra gerçek bir kitap tutkunu olması yatar. En zor savaş koşullarında ve cephede dahi yanında kitap taşımış, okuduğu metinlerin kenarlarına notlar almıştır. Çok iyi derecede Fransızca bilmesi, sürekli araştırması, sanata ve eğitime öncelik vermesi ve en önemlisi \"Rumeli inadı\" denilen vazgeçmez güçlü iradesi her genç için harika bir örnektir."
+            },
+            {
+              "number": 13,
+              "question": "İleride meslek seçerken temel ilkemiz ne olmalıdır? Herkes üniversite okumak zorunda mıdır?",
+              "speaker": "İlber Ortaylı",
+              "answer": "İnsan daha en başından âşık olduğu ve yeteneğinin bulunduğu işi seçmelidir. Sevmediği bir işi yapan kişi ne kadar çalışsa da gayesini kaybeder. Herkes akademisyen veya hukukçu olmak zorunda değildir; işini en iyi şekilde yapan bir usta, marangoz veya muslukçu da kendi alanında bir profesör kadar elit ve saygındır. Saygınlık diplomadan değil, işini nitelikli yapmaktan gelir."
+            },
+            {
+              "number": 14,
+              "question": "Anadilimiz Türkçeyi doğru ve güzel konuşmak neden önemlidir?",
+              "speaker": "İlber Ortaylı",
+              "answer": "Yabancı diller öğrenilmelidir ancak kendi anadilimiz olan Türkçe asla ihmal edilmemelidir. Dişlerin arkasından yuvarlayarak, özensiz ya da spikerlerin/televizyonun yanlış telaffuzlarını taklit ederek konuşmak Türkçeye büyük zarardır. Dil bir cemiyetin ruhudur; zengin ve doğru bir Türkçe ile konuşmak, duygu ve düşüncelerimizi net ifade etmenin ilk şartıdır."
+            },
+            {
+              "number": 15,
+              "question": "İlber Hoca’ya göre tarihimizi ve dünyayı anlamak için nereleri tanımalı ve görmeliyiz?",
+              "speaker": "İlber Ortaylı",
+              "answer": "Ortaylı'ya göre Türkiye'yi tanımak için öncelikle komşu ve köklü coğrafyaları anlamak gerekir. Türkiye'den dışarı çıkıldığında ilk görülmesi gereken yer İran'dır; zira İran kavranmadan Türk tarihi eksik anlaşılır. Dünyada ise Semerkand, Buhara, Kudüs, Roma, Floransa ve İstanbul medeniyetlerin merkezleridir. Yurt içinde ise sadece sahillere gitmek yerine Konya Beyşehir, Elmalı-Korkuteli hattı, Safranbolu ve Kastamonu gibi tarih ve mimari dolu Anadolu kasabaları keşfedilmelidir."
+            }
+          ],
+          "student": "Şevval Halıcı",
+          "grade": "7/A"
+        }
+      ]
+    },
+    {
+      "id": "ayin-film-onerisi",
+      "navLabel": "Ayın Film Önerisi",
+      "title": "Ayın Film Önerisi: Atatürk 1881–1919",
+      "banner": {
+        "style": "grid-red",
+        "eyebrow": "Ayın Film Önerisi",
+        "title": "ATATÜRK 1881–1919",
+        "subtitle": "Film analizi ve inceleme afişi"
+      },
+      "blocks": [
+        {
+          "type": "film_review",
+          "title": "Atatürk 1881–1919",
+          "subtitle": "The Dawn of a Nation",
+          "posters": [
+            {
+              "src": "assets/months/ekim/film-ataturk-banner.jpg",
+              "caption": "Atatürk 1881–1919 — Film Afişi",
+              "fullWidth": true
+            }
+          ],
+          "analysisTitle": "ATATÜRK 1881 – 1919",
+          "analysisSubtitle": "Film Analizi ve İnceleme Afişi",
+          "metadata": [
+            { "label": "Yönetmen:", "value": "Mehmet Ada Öztekin" },
+            { "label": "Başrol:", "value": "Aras Bulut İynemli (Mustafa Kemal)" },
+            { "label": "Senaryo:", "value": "Necati Şahin" },
+            { "label": "Kadro:", "value": "Songül Öden, Mehmet Günsür, Sarp Akkaya, Esra Bilgiç" },
+            { "label": "Yapım:", "value": "Lanistar Medya & O3 Medya" },
+            { "label": "Müzik & Süre:", "value": "Batu Şener | 132 Dakika (1. Film)" }
+          ],
+          "columns": [
+            {
+              "heading": "Filmin Konusu ve Tarihi Silsile",
+              "paragraphs": [
+                "Film; 1881 yılında Selanik'te doğan bir çocuğun, yetimlikten askerî mekteplere, Çanakkale zaferinden 1919'da Samsun'a uzanan destansı dönüşümünü konu alır."
+              ],
+              "bullets": [
+                "**Çocukluk Dönemi:** Babası Ali Rıza Efendi'nin kaybı, Zübeyde Hanım'ın şefkati ve Şemsi Efendi Mektebi'nde filizlenen vatan sevgisi.",
+                "**Askerî İdealizm:** Harp Akademisi yılları, Osmanlı İmparatorluğu'nun çöküş sürecine tanıklık ve vatanın kurtuluşu için kurulan gizli örgütler.",
+                "**Çanakkale Destanı:** 1915'te Arıburnu ve Anafartalar'da askeri dehasıyla tarih yazan ve bir milletin umudu haline gelen Anafartalar Kahramanı."
+              ]
+            },
+            {
+              "heading": "Filmin Öne Çıkan Sinematografik Yönleri",
+              "bullets": [
+                "**1. İnsan Atatürk Vurgusu:** Film, Mustafa Kemal'i sadece kırılmaz bir asker olarak değil; üzüntüleri, ailesine düşkünlüğü, yalnızlığı ve duygularıyla \"insani\" boyutuyla işler.",
+                "**2. Görsel Görkem ve Prodüksiyon:** Tarihi kostümler, 1900'lerin başında geçen atmosfer ve epik savaş sahneleri dünya standartlarında bir prodüksiyon sunar.",
+                "**3. Müzik ve Duygu Yoğunluğu:** Batu Şener'in epik besteleri, sahnelerdeki vatan sevgisini ve milli mücadele ruhunu izleyiciye güçlü bir şekilde hissettirir."
+              ]
+            }
+          ],
+          "stills": [
+            { "src": "assets/months/ekim/film-still-monastir.jpg", "caption": "Manastır, 1899" },
+            { "src": "assets/months/ekim/film-still-selanik.jpg", "caption": "Selanik, 1890'lar" },
+            { "src": "assets/months/ekim/film-still-canakkale.jpg", "caption": "Çanakkale, 1915" }
+          ],
+          "goldenMessage": {
+            "heading": "Filmin Altın Mesajı",
+            "quote": "Özgürlük ve bağımsızlık benim karakterimdir!",
+            "body": "Atatürk 1881–1919 filmi, en umutsuz anlarda bile inancı ve vatan sevgisini kaybetmemeyi öğretir. Bir milletin kaderini, vatanı için her şeyini ortaya koyan kararlı bir lider ve onun arkasında birleşen cesur bir halk değiştirir."
+          },
+          "student": "Şevval Halıcı",
+          "grade": "7/A"
+        }
+      ]
+    }
+  ]
+}

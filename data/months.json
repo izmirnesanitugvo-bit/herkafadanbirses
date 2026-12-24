@@ -1,0 +1,114 @@
+{
+  "siteTitle": "Her Kafadan Bir Ses",
+  "school": "İTÜ Geliştirme Vakfı Özel İzmir Ortaokulu",
+  "slogan": "Okumak düşünmektir. Düşünmek yarının mimarisidir.",
+  "academicYear": "2026-2027",
+  "defaultMonth": "kasim",
+  "heroImage": "assets/hero/hero-cover.jpg",
+  "logoImage": "assets/hero/itugvo-logo.png",
+  "months": [
+    {
+      "id": "eylul",
+      "label": "Eylül",
+      "shortLabel": "Eyl",
+      "color": "#1b3b6f",
+      "accent": "#2d5ca6",
+      "status": "published",
+      "subtitle": "Yeni Döneme Merhaba: Kütüphaneler, Söyleşi ve Hayal Gücü",
+      "themeStyle": "botanical",
+      "file": "data/months/eylul.json"
+    },
+    {
+      "id": "ekim",
+      "label": "Ekim",
+      "shortLabel": "Eki",
+      "color": "#155fa0",
+      "accent": "#9e1c20",
+      "status": "published",
+      "subtitle": "Cumhuriyetin 103. Yılı Özel Sayısı",
+      "themeStyle": "grid-red",
+      "file": "data/months/ekim.json"
+    },
+    {
+      "id": "kasim",
+      "label": "Kasım",
+      "shortLabel": "Kas",
+      "color": "#0f6b6c",
+      "accent": "#1e3a5f",
+      "status": "published",
+      "subtitle": "10 Kasım Özel: Ata'ya Mektuplar",
+      "themeStyle": "memorial",
+      "file": "data/months/kasim.json"
+    },
+    {
+      "id": "aralik",
+      "label": "Aralık",
+      "shortLabel": "Ara",
+      "color": "#5b7a38",
+      "accent": "#5b7a38",
+      "status": "upcoming",
+      "subtitle": "Yakında yayında",
+      "themeStyle": "themed"
+    },
+    {
+      "id": "ocak",
+      "label": "Ocak",
+      "shortLabel": "Oca",
+      "color": "#df9518",
+      "accent": "#c27d0c",
+      "status": "upcoming",
+      "subtitle": "Yakında yayında",
+      "themeStyle": "themed"
+    },
+    {
+      "id": "subat",
+      "label": "Şubat",
+      "shortLabel": "Şub",
+      "color": "#d9541e",
+      "accent": "#b84012",
+      "status": "upcoming",
+      "subtitle": "Yakında yayında",
+      "themeStyle": "themed"
+    },
+    {
+      "id": "mart",
+      "label": "Mart",
+      "shortLabel": "Mar",
+      "color": "#8f1d2c",
+      "accent": "#751422",
+      "status": "upcoming",
+      "subtitle": "Yakında yayında",
+      "themeStyle": "themed"
+    },
+    {
+      "id": "nisan",
+      "label": "Nisan",
+      "shortLabel": "Nis",
+      "color": "#5b2556",
+      "accent": "#481c44",
+      "status": "upcoming",
+      "subtitle": "Yakında yayında",
+      "themeStyle": "themed"
+    },
+    {
+      "id": "mayis",
+      "label": "Mayıs",
+      "shortLabel": "May",
+      "color": "#413e7a",
+      "accent": "#322f61",
+      "status": "upcoming",
+      "subtitle": "Yakında yayında",
+      "themeStyle": "themed"
+    },
+    {
+      "id": "haziran",
+      "label": "Haziran",
+      "shortLabel": "Haz",
+      "color": "#5d6166",
+      "accent": "#44474b",
+      "status": "upcoming",
+      "subtitle": "Yakında yayında",
+      "themeStyle": "themed"
+    }
+  ]
+}

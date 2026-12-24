@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Her Kafadan Bir Ses — İTÜ GVO Özel İzmir Ortaokulu</title>
+  <meta name="description" content="İTÜ Geliştirme Vakfı Özel İzmir Ortaokulu öğrencilerinin aylık kültür, edebiyat, araştırma ve sanat blogu." />
+  <link rel="icon" type="image/png" href="assets/hero/itugvo-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Lora:ital,wght@0,400..700;1,400..600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">İçeriğe geç</a>
+
+  <!-- Hero Banner with Interactive 10-Month Book Spine Navigation -->
+  <header class="site-hero" id="top">
+    <div class="hero-stage">
+      <img
+        id="hero-bg-img"
+        class="hero-bg-img"
+        src="assets/hero/hero-cover.jpg"
+        alt="Her Kafadan Bir Ses — İTÜ Geliştirme Vakfı Okulları kütüphane kapağı"
+      />
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <!-- Subtle Logo Link Overlay (top-left of wall area) -->
+      <a href="#top" class="hero-logo-hitbox" aria-label="Her Kafadan Bir Ses — Ana Sayfa"></a>
+
+      <!-- Interactive 10-Book Spine Stack (Left Side, replaces baked-in text cleanly) -->
+      <nav class="book-stack-nav" aria-label="Aylık Sayılar">
+        <div class="book-stack" id="book-stack">
+          <!-- Populated dynamically from data/months.json -->
+        </div>
+      </nav>
+
+      <!-- Active Issue Ribbon Badge (bottom right) -->
+      <div class="hero-issue-badge" id="hero-issue-badge" aria-live="polite">
+        <span class="badge-eyebrow">Aktif Sayı</span>
+        <strong class="badge-month" id="hero-badge-month">Kasım</strong>
+        <span class="badge-sub" id="hero-badge-sub">10 Kasım Özel: Ata'ya Mektuplar</span>
+      </div>
+    </div>
+
+    <!-- Mobile Horizontal Month Bar -->
+    <nav class="mobile-months-bar" aria-label="Aylar (Mobil)">
+      <div class="mobile-months-track" id="mobile-months-track">
+        <!-- Populated dynamically from data/months.json -->
+      </div>
+    </nav>
+  </header>
+
+  <!-- Sticky Navigation & Utility Bar -->
+  <div class="sticky-bar" id="sticky-bar">
+    <div class="sticky-bar-inner">
+      <a href="#top" class="sticky-brand" aria-label="En başa dön">
+        <img src="assets/hero/itugvo-logo.png" alt="İTÜ GVO Logo" class="sticky-logo" onerror="this.style.display='none'" />
+        <div class="sticky-brand-text">
+          <span class="sticky-title">Her Kafadan Bir Ses</span>
+          <span class="sticky-month-chip" id="sticky-month-chip">Kasım</span>
+        </div>
+      </a>
+
+      <nav class="toc-nav" id="toc-nav" aria-label="Bu Sayıdaki Bölümler">
+        <!-- Section jump pills populated dynamically -->
+      </nav>
+
+      <div class="search-wrap">
+        <label for="blog-search" class="sr-only">Öğrenci, sınıf veya konu ara</label>
+        <input
+          type="search"
+          id="blog-search"
+          class="search-input"
+          placeholder="Öğrenci, sınıf (5/A) veya konu ara…"
+          autocomplete="off"
+        />
+        <button type="button" id="search-clear" class="search-clear" aria-label="Aramayı temizle" hidden>×</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Monthly Content -->
+  <main id="main-content" class="main-content">
+    <!-- Month Header Summary Strip -->
+    <section class="month-overview" id="month-overview" aria-live="polite">
+      <div class="container">
+        <div class="month-overview-inner">
+          <div class="month-overview-copy">
+            <p class="month-kicker" id="month-kicker">İTÜ Geliştirme Vakfı Özel İzmir Ortaokulu • 2026–2027</p>
+            <h1 class="month-title" id="month-title">Yükleniyor…</h1>
+            <p class="month-subtitle" id="month-subtitle"></p>
+          </div>
+          <div class="month-overview-meta">
+            <div class="meta-stat">
+              <span class="meta-num" id="stat-sections">–</span>
+              <span class="meta-label">Bölüm</span>
+            </div>
+            <div class="meta-stat">
+              <span class="meta-num" id="stat-entries">–</span>
+              <span class="meta-label">Çalışma</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="search-status" id="search-status" hidden>
+          <span id="search-status-text"></span>
+          <button type="button" id="search-reset-btn" class="text-btn">Tümünü göster</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic Month Sections Container -->
+    <div id="sections-container" class="sections-container">
+      <div class="loading-state">
+        <div class="spinner" aria-hidden="true"></div>
+        <p>Sayı hazırlanıyor…</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/hero/itugvo-logo.png" alt="İTÜ GVO Logo" class="footer-logo" onerror="this.style.display='none'" />
+        <div>
+          <strong class="footer-title">Her Kafadan Bir Ses</strong>
+          <p class="footer-school">İTÜ Geliştirme Vakfı Özel İzmir Ortaokulu</p>
+          <p class="footer-slogan">"Okumak düşünmektir. Düşünmek yarının mimarisidir."</p>
+        </div>
+      </div>
+
+      <div class="footer-archive">
+        <h2 class="footer-heading">Aylık Arşiv</h2>
+        <div class="footer-months" id="footer-months">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2026–2027 İTÜ Geliştirme Vakfı Özel İzmir Ortaokulu — Öğrenci Blogu</span>
+        <a href="#top" class="back-to-top">Yukarı Çık ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Photos & Posters -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Görsel Önizleme" hidden>
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Kapat">×</button>
+    <div class="lightbox-stage">
+      <img id="lightbox-img" src="" alt="" />
+      <p id="lightbox-caption" class="lightbox-caption" hidden></p>
+    </div>
+  </div>
+
+  <!-- Toast for upcoming months -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/renderers.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

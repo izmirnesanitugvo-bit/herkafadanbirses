@@ -1,0 +1,123 @@
+{
+  "id": "kasim",
+  "label": "Kasım",
+  "title": "Kasım Ayı — Ata’ya Mektuplar",
+  "subtitle": "10 Kasım Atatürk'ü Anma Özel Sayısı • Aramızdan ayrılışının 88. yılında sevgi, saygı ve sonsuz özlemle…",
+  "themeStyle": "memorial",
+  "sections": [
+    {
+      "id": "ataya-mektuplar",
+      "navLabel": "Ata’ya Mektuplar",
+      "title": "Ata’ya Mektuplar",
+      "banner": {
+        "style": "memorial",
+        "eyebrow": "10 Kasım Özel Sayısı",
+        "title": "Ata’ya Mektuplar",
+        "subtitle": "10 Kasım’da sevgi, saygı ve sonsuz özlemle…",
+        "bannerImage": "assets/months/kasim/ataya-mektuplar-banner.jpg"
+      },
+      "blocks": [
+        {
+          "type": "intro",
+          "eyebrow": "Editörün Notu",
+          "title": "10 Kasım…",
+          "paragraphs": [
+            "Takvim yapraklarında bir tarih olmanın çok ötesinde; kalplerimizde derin bir sevgi, tarifsiz bir özlem ve hiç dinmeyen bir minnet duygusu…",
+            "Aramızdan ayrılışının 88. yıl dönümünde fikirleriyle yolumuzu aydınlatan, bizlere Cumhuriyet’i ve bağımsızlığı armağan eden Büyük Önder Mustafa Kemal Atatürk’ü saygı, sevgi ve özlemle anıyoruz.",
+            "Bu kez öğrencilerimiz, duygularını şiirlere değil, mektuplara emanet etti. Kimi teşekkürlerini dile getirdi, kimi hayallerini anlattı, kimi de Atatürk’ün kendilerine bıraktığı en değerli miras olan Cumhuriyet’i sonsuza dek yaşatma sözünü verdi.",
+            "Her satırında bir özlem, her kelimesinde bir sevgi, her mektubunda Atatürk’e uzanan tertemiz bir yürek var.",
+            "Şimdi öğrencilerimizin kaleminden dökülen satırlarla geçmişten geleceğe uzanan bu anlamlı yolculuğa davetlisiniz.",
+            "Çünkü bazı insanlar aramızdan ayrılsa da fikirleriyle yaşamaya devam eder. Atam, sen de daima kalbimizde ve yolumuzdasın!"
+          ],
+          "highlight": "10 Kasım’da sevgi, saygı ve sonsuz özlemle…"
+        },
+        {
+          "type": "letter_collection",
+          "letters": [
+            {
+              "badge": "Ata’ya Mektup Yarışması’nda 2.’lik Ödülü Alan Eser",
+              "salutation": "Sevgili Ata’m,",
+              "paragraphs": [
+                "Seni bu hayatta görmeyi çok isterdim ama olmamış, yaşım yetmemiş. Olsun, bu hayatta seni anlamanın tek yolu sadece seni görmek değil ki… Sen de demiştin, \"Beni görmek demek mutlaka yüzümü görmek değildir. Benim fikirlerimi, benim duygularımı anlıyorsanız ve hissediyorsanız bu kâfidir\" diye. Ata’m, senin ve silah arkadaşlarının yaptığı işler tarihten silinmeye çalışılan bir ülkenin, bir milletin kaderini değiştirdi. Yaptığınız o büyük fedakarlıkların değerini günümüzde daha da iyi anlıyoruz.",
+                "Senin ilke ve inkılaplarınla bir ülke yeniden ayağa kalktı. Sen, yok olmanın eşiğine gelmiş bir milleti şahlandırdın ve kalkındırdın. Eğer sen ve silah arkadaşların olmasaydı inan, şu anki Türkiye’den eser kalmazdı ve elbette ben de sana bu mektubu yazıyor olamazdım. Ata’m, eğer şu anki Türkiye devletini görebilseydin eminim ki bizimle çok büyük gurur duyardın. Şimdilerde dünyanın dört bir yanında savaşlar oluyor ama senin izinden gelen Türkiye, bu savaşlardan şiddetle uzak duruyor ve barış tohumlarının ekilmesine yardımcı oluyor. Şüphesiz ki savaşların ne kadar acı ve yıkıcı olduğunu en iyi sen bilirsin. Eğer herkes senin duygu ve düşüncelerini anlayabilseydi dünya mükemmel bir yer olurdu.",
+                "Senin fikirlerin insanları o kadar çok etkiledi ki bazı liderler senin vefatından sonra bile sana övgüler yağdırdı. Örnek vermek gerekirse Winston Churchill senin hakkında şu sözleri sarf etmiştir: \"Savaşta Türkiye’yi kurtaran, savaştan sonra da Türk milletini yeniden dirilten Atatürk’ün ölümü, yalnız yurt için değil Avrupa için de büyük bir kayıptır. Her sınıf halkın onun ardından döktükleri gözyaşları, bu büyük kahraman ve modern Türkiye’nin Ata’sına layık bir tezahürden başka bir şey değildir.\" Kısaca senin inkılapların, fikirlerin ve düşüncelerinin önemi sadece Türk halkı ile sınırlı değildir. Senin her hareketin, her sözün tüm insanlık üzerinde derin etkiler bırakmıştır. Bu etkiler o kadar büyüktür ki senin fikirlerin dünyanın dört bir tarafındaki okullarda çocuklara öğretiliyor ve bu çocuklara Atatürk sevgisi aşılanıyor. Biliyoruz ki sen çocukları çok seviyorsun bu yüzden de dünya çocukları senin bu sevgine layık olmaya çalışıyorlar. Senin çocuklara armağan ettiğin ve dünyada çocuklara armağan edilmiş ilk bayram olan 23 Nisan’da çocuklar bir araya gelerek kutlamalar yapıyor ve senin sevgini yaşatıyorlar. Ata’m, sen öyle bir liderdin ki kendinden çok halkını düşündün. Uygun ilke ve inkılaplarla bir ülkeyi yeniden ayağa kaldırdın. Umuyorum ki senin sevginle büyüyen çocuklar da senin gibi birer lider olacaklardır.",
+                "Ata’m, ben de büyüdüğümde senin inkılaplarına, fikirlerine layık bir birey olmak istiyorum ve tıpkı senin gibi ülkeme faydalı olmaya çalışıyorum. Ülkemize senin fikirlerini örnek alarak hizmet vermek istiyorum ve benden sonra gelecek nesillere de senin fikirlerine layık bir birey olmayı öğretmeye çalışacağım. Ben bir genç olarak tıpkı senin yolunda ilerleyeceğim ve senin kurduğun cumhuriyeti hayatım boyunca yaşatacağım. Senin de dediğin gibi, \"Ey Türk gençliği! Birinci vazifen; Türk istiklalini, Türk cumhuriyetini, ilelebet muhafaza ve müdafaa etmektir. Mevcudiyetinin ve istikbalinin yegâne temeli budur. Bu temel, senin en kıymetli hazinendir.\""
+              ],
+              "closing": "Ata’m, bu mektubumu bitirirken bu mektubu sana bizzat vermek isterdim ama maalesef nasip olmadı. Yine de bu mektubu okuyacağını biliyorum. Bu mektubu sana, senin cumhuriyeti kurduğun 29 Ekim’de yazıyorum. Huzur içinde uyu Ata’m.",
+              "student": "Atlas Kılınç",
+              "grade": "7/A",
+              "number": "153",
+              "school": "İTÜ Geliştirme Vakfı Özel İzmir Ortaokulu"
+            },
+            {
+              "salutation": "Sevgili Atatürk,",
+              "paragraphs": [
+                "Aramızdan ayrılışının 88. yılında sana olan sevgimi, saygımı ve özlemimi dile getirmek için bu mektubu kaleme alıyorum. Her sabah okulumuzun bahçesinden içeri girerken senin bize miras bırakmış olduğun bayrağımızın önünden geçiyor, sınıflarımızda yer alan resmine bakarak güne başlıyoruz. Seni fiziksel olarak hiç görmemiş olsak da senin fikirlerin, ideallerin ve cumhuriyetin ışığı bize her zaman rehberlik ediyor.",
+                "Senin şu anlamlı sözün her zaman zihnimde ve içimde çınlıyor: \"Beni görmek demek mutlaka yüzümü görmek değildir. Benim fikirlerimi, benim duygularımı anlıyorsanız ve hissediyorsanız bu kâfidir.\" Bizler senin yüzünü göremesek de bıraktığın fikirleri ve inkılapları her gün okul sıralarımızda özgürce fikirlerimizi ifade edebilirken ve okuduğumuz kitaplarda hissediyoruz. Bir kız çocuğu olarak bana okuma hakkı tanıdığın için sonsuz minnet duyuyorum. Bize miras bıraktığın güzel dilimizin tüm zenginlikleriyle duygu ve düşüncelerimizi ifade ederken ve verdiğin büyük mücadeleleri öğrenirken seni anlamanın ne demek olduğunu çok daha iyi anlıyoruz. Benim için seni görmek kurduğun cumhuriyetin değerlerini yaşatabilmek, sonsuz mücadelelerle kurduğun bu vatanın değerini bilebilmektir.",
+                "Biz Türk gençliği olarak hangi mesleği seçersek seçelim öncelikle senin hayal ettiğin gibi dürüst, çalışkan, vatanını seven ve özgür hareket edebilen bireyler olmak için çabalıyoruz.",
+                "Türk gençliğine emanetin olan cumhuriyeti korumak onu daha ileriye taşımak ve bu vatanın adını başarılarımızla dünyada duyurmak için çok çalışmaya devam edeceğiz. Senin ışığın her zaman yolumuzu aydınlatacak. Seni büyük bir saygı, sevgi ve tükenmeyen bir minnetle anıyorum."
+              ],
+              "closing": "Her ne kadar aramızdan ayrılmış olsan da senin fikirlerini, ideallerini ve inkılaplarını sonsuza kadar yaşatacağıma bir Türk genci olarak söz veriyorum.",
+              "student": "İrem Naz Oğuz",
+              "grade": "7/B",
+              "number": "172",
+              "school": "İTÜ Geliştirme Vakfı Özel İzmir Ortaokulu"
+            },
+            {
+              "salutation": "Sevgili Atatürk,",
+              "paragraphs": [
+                "\"Beni görmek demek mutlaka yüzümü görmek değildir. Benim fikirlerimi, benim duygularımı anlıyorsanız ve hissediyorsanız bu kâfidir.\" Bence sen bu sözünde çok haklısın. Seni görünce insanlar sadece yüzünü görmek olduğunu düşünürler. Fakat bu görme olayı sadece fiziksel olarak değildir, aynı zamanda duygusal olarak da anlamaktır. Ben seni çok iyi görüyorum. Hem fiziksel hem de duygusal anlamda. Çünkü sen çok iyi birisin, ileri görüşlüsün, yenilikçisin, bilgi ve deneyimlerin var. Bu özelliklerin bana farklı ve güzel bir bakış açısı elde etmeme olanak sağlıyor.",
+                "Sen ülkemizin geleceği açısından çok önemlisin. Ülkemiz hep senin sayende gelişti, büyüdü ve kendini ileriye taşıdı. Sana bu anlamda teşekkür ediyorum. Ayrıca kazandığın savaşlarla da ülkemizin milli birlik ve beraberlik kavramı gelişti, ülkemizin sana olan güveni arttı. Ayrıca çocuklara da çok yardımın dokundu. Çocukların senin sayende bir sürü güzel ve önemli bayramı var. Aynı zamanda çocuklara eğitimde de çok katkı sağladın. Arapça alfabeyi Türkçeye çevirdin. Böylece çocukların alfabeyi daha kolay anlamasını ve daha kolay ezberlemesini sağladın.",
+                "Keşke hala yaşıyor olsaydın. Çünkü sen öldüğünde ülkemizdeki düzen sarsıldı. Eskiden herkes iyi anlaşırdı. Şimdi herkes kavga ediyor. Eskiden eğitime daha çok önem verilirdi. Şimdi ise eğitim önemli bir şey gibi değil, tam tersine çok normal bir şeymiş gibi görünüyor. Son olarak da bayramlar artık daha az coşkulu kutlanıyor. Eskiden herkes sokaklara çıkıp kutlar balkonlara bayraklar asılırdı. Söyleyeceklerim bu kadar. Umarım iyisindir."
+              ],
+              "closing": "Sevgiler,",
+              "student": "Pera Koyuncuoğlu",
+              "grade": "7/B",
+              "school": "İTÜ Geliştirme Vakfı Okulları Özel İzmir Ortaokulu"
+            },
+            {
+              "salutation": "Sevgili Ata’m,",
+              "paragraphs": [
+                "Bu mektubu yazarken içim içime sığmıyor. Eğer sen olmasaydın bizim haklarımız, özgürlüğümüz, egemenliğimiz de olmazdı. Senin sayende bugün okula gidebiliyor, seçimlere katılabiliyor, istediğimiz gibi giyiniyoruz. Bizler Türk gençleri olarak fikirlerini yaşatmaya, yarınlarımızın en büyük hazinesi Cumhuriyeti senin izinde geleceğe taşımaya devam ediyoruz.",
+                "Ata’m belki seni hiç görmedim fakat her aynaya baktığımda yalnızca kendimi değil seni ve senin bize armağan ettiğin özgürlüğü ve bizi biz yapan her duyguyu hissediyorum. Ve o an senin yıllar önce söylediğin günümüze ışık tutan “Beni görmek demek mutlaka yüzümü görmek değildir. Benim fikirlerimi, benim duygularımı anlıyorsanız ve hissediyorsanız bu kâfidir.” sözünü artık daha iyi anlıyorum.",
+                "Sevgili Ata’m, senin yüzünü görmesek de fikirlerin, düşüncelerin, senin bize verdiğin haklar en büyük mirasımız olarak sonsuza dek yaşamaya devam edecek."
+              ],
+              "closing": "Sonsuz sevgi, minnet ve özlemle… Açtığın yolda yürüyen bir Türk genci.",
+              "student": "Zeynep Sena Bolatoğlu",
+              "grade": "6/A",
+              "school": "İTÜ Geliştirme Vakfı Özel İzmir Ortaokulu"
+            },
+            {
+              "salutation": "Sevgili Ata’m,",
+              "paragraphs": [
+                "Ben Aylin, 2026 yılında Türkiye’de yaşayan bir gencim. Şu anda 7. sınıfa gidiyorum. Bize, gençliğe emanet ettiğin Cumhuriyeti korumak ve daha da ileriye taşımak için çok çabalıyorum. Cumhuriyeti sadece bir yönetim biçimi olarak değil, bir yaşam biçimi olarak görüyorum. Bu değerleri benimseyerek eşitliğe, egemenliğe ve adalete çok önem veriyorum.",
+                "Sen benim için sadece bir devlet adamı değilsin. İlkelerini ve fikirlerini benimsediğim, hayata bakış açımın şekillenmesinde katkısı olan bir rol modelsin. Ne yazık ki seni canlı canlı gözlerimle görebilme fırsatım olmadı. Ancak seni hiç görmeden, hiç tanımadan fikirlerini benimsemem aslında tuhaf değil. Aksine senin de dediğin gibi seni görmek seni canlı olarak görmek değil, fikirlerini ve içsel değerlerini görmektir. Bu nedenle sen benim için sadece tarihten bir karakter değilsin.",
+                "Ben adalet duygusu güçlü bir çocuk olarak büyüdüm. Gerek aile ortamımda gerek sosyal hayatımda ve gerek cumhuriyet değerlerinde hep en adil yol için savaştım, hep daha adaletli bir ülkenin hayalini kurdum. Adaletin yanı sıra hep özgürlükçü bir bakış açısı benimsemeye çalıştım. Çünkü ben inanıyorum ki bu hayatta düzenin de huzurun da mutluluğun da anahtarı adalet ve özgürlük.",
+                "Ülkenin genel durumundan bahsetmem gerekirse, için rahat olsun. Gençlik cumhuriyetçi, özgürlükçü bir şekilde büyüyor. İlkelerin hala nesilden nesile aktarılıyor. Belki her şey kusursuz değil ama ardında hala çabalayan, vazgeçmeyen bir millet bıraktın. Biz biliyoruz ki “Muhtaç olduğumuz kudret, damarlarımızdaki asil kanda mevcut.”",
+                "Bunun yanında bilim, sanat ve spora da çok değer veriyoruz. 2024 yılında Alper Gezeravcı, tarihin ilk astronotu olarak uluslararası uzay istasyonunda görev aldı. Milli voleybol takımımız “Filenin Sultanları” uluslararası birçok başarı elde etti. Sanatçılarımız ve müzik gruplarımız da küresel çapta başarılar elde etti. Bu başarılar yıllarca devam edecek ve katlanarak artacak, bundan emin olabilirsin.",
+                "Vatanımız kötü olaylara da şahit oldu. 6 Şubat 2023’te Kahramanmaraş ilimizde çok büyük bir deprem oldu. Halkımız ve binalarımız bu depreme hazırlıksız yakalandı. Deprem, bizden on binlerce can aldı. Ancak halkımız el ele verdi ve bütün vatan tek bir yürek oldu. Bu da milli birlik ve beraberliğimizin en büyük göstergelerinden biri oldu.",
+                "Teknoloji alanında da büyük gelişmeler oldu. Yapay zekâ hayatımıza girdi ve yaşamımızda büyük bir yer edindi. Bunun hem olumlu hem olumsuz sonuçları oldu. Ayrıca akıllı telefonlar icat edildi. Artık hemen hemen herkeste var ama bu sosyal hayatı net bir şekilde zedeledi.",
+                "Sonuç olarak bize emanet ettiğin vatan emin ellerde. Sen içini rahat tut Ata’m. Biz seni görmemiş olabiliriz ama senin ilkelerini, değerlerini benimsedik ve benimsemeye devam edeceğiz."
+              ],
+              "closing": "Sevgilerle,",
+              "student": "Aylin Pirim",
+              "grade": "7/A",
+              "school": "İTÜ Geliştirme Vakfı Özel İzmir Ortaokulu"
+            },
+            {
+              "salutation": "Sevgili Mustafa Kemal Atatürk,",
+              "paragraphs": [
+                "Sen bizi yokluktan, hiçlikten ve kıtlıktan kurtardın. Seni hiç görmemiş olsak da düşüncelerini öğreniyor, değerlerini daha iyi anlıyoruz. Bizlere emanet ettiğin Türkiye Cumhuriyeti'nde özgürce yaşayabiliyor, eğitim alabiliyor ve geleceğe umutla bakabiliyoruz. Bunun için sana minnettarız Ata’m. Bizlere bağımsız bir ülke ve özgür bir gelecek bıraktığın için seni daima minnetle anıyoruz Ata’m.",
+                "Sen bize yokluktan yepyeni bir ülke, yepyeni bir cumhuriyet, yepyeni bir yaşam oluşturdun. Senin sayende bu mektubu yazabiliyor; bu hayatı, bu anı yaşayabiliyorum. Sana kendim, arkadaşlarım, sınıfım, şehrim ve ülkem adına çok teşekkür ederim. Ülkemizin bu kadar gelişmesinin, eşitliğin, iyi eğitimin kaynağı sensin Mustafa Kemal Atatürk. Sen sadece bizi değil, tüm dünyayı etkiledin. İzindeyiz Ata’m. Seni fikirlerinle yaşatmaya devam edeceğiz, seni her daim anacağız. Sana minnettarız Mustafa Kemal Atatürk."
+              ],
+              "closing": "Şimdi tüm Türkiye aynı anda söyleyemeyeceği için ben herkes adına söylüyorum. NE MUTLU TÜRKÜM DİYENE!",
+              "student": "Kıvanç Ünal",
+              "grade": "5/C",
+              "school": "İTÜ Geliştirme Vakfı Özel İzmir Ortaokulu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
