@@ -15,6 +15,7 @@ const VALID_BLOCK_TYPES = new Set([
   'poem_grid',
   'letter_collection',
   'film_review',
+  'visual_cards',
   'gallery',
   'rich_article',
 ]);
@@ -142,6 +143,7 @@ if (monthsMeta) {
           if (blk.type === 'poem_grid') totalEntries += (blk.poems || []).length;
           if (blk.type === 'letter_collection') totalEntries += (blk.letters || []).length;
           if (blk.type === 'film_review') totalEntries += 1;
+          if (blk.type === 'visual_cards') totalEntries += (blk.items || []).length;
           if (blk.type === 'gallery') totalEntries += (blk.items || []).length;
           if (blk.type === 'rich_article') totalEntries += 1;
         }

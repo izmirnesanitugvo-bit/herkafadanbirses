@@ -598,6 +598,23 @@
     `;
   }
 
+  function renderVisualCards(block) {
+    const cardsHtml = (block.items || [])
+      .map((item) => {
+        const alt = item.caption || [item.student, item.grade].filter(Boolean).join(' — ') || 'Öğrenci çalışması';
+        const searchText = buildSearchAttr([item.title, item.student, item.grade, item.caption]);
+        return `
+          <article class="content-card visual-work-card" data-searchable="true" data-search="${searchText}">
+            ${item.title ? `<h3 class="visual-work-title">${esc(item.title)}</h3>` : ''}
+            ${renderZoomImage(item.src, alt, item.caption || '', 'visual-work-fig')}
+            ${renderSignature(item.student, item.grade, item.school)}
+          </article>
+        `;
+      })
+      .join('');
+    return `<div class="visual-cards-grid">${cardsHtml}</div>`;
+  }
+
   function renderGallery(block) {
     const items = (block.items || [])
       .map((item) => renderZoomImage(item.src, item.caption || block.title || 'Galeri', item.caption || ''))
@@ -650,6 +667,7 @@
     poem_grid: renderPoemGrid,
     letter_collection: renderLetterCollection,
     film_review: renderFilmReview,
+    visual_cards: renderVisualCards,
     gallery: renderGallery,
     rich_article: renderRichArticle,
   };
@@ -665,6 +683,7 @@
       else if (blk.type === 'poem_grid') count += (blk.poems || []).length;
       else if (blk.type === 'letter_collection') count += (blk.letters || []).length;
       else if (blk.type === 'film_review') count += 1;
+      else if (blk.type === 'visual_cards') count += (blk.items || []).length;
       else if (blk.type === 'gallery') count += (blk.items || []).length;
       else if (blk.type === 'rich_article') count += 1;
     }

@@ -675,6 +675,10 @@ input {
   margin-top: 2px;
 }
 
+.banner-themed .note-eyebrow {
+  color: var(--banner-color, var(--active-month-color));
+}
+
 .note-eyebrow {
   display: block;
   font-size: 0.82rem;
@@ -1434,6 +1438,51 @@ input {
   font-size: 0.98rem;
   line-height: 1.7;
   color: #2f3b48;
+}
+
+/* ================= VISUAL WORK CARDS (e.g. Aralık 2027'ye Mektuplar) ================= */
+.visual-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.visual-work-card {
+  padding: 18px 18px 16px;
+  border-top: 4px solid var(--active-month-color);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.visual-work-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  color: var(--navy);
+}
+
+.visual-work-fig {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.visual-work-fig img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+  box-shadow: var(--shadow-sm);
+  background: #faf9f6;
+}
+
+@media (max-width: 820px) {
+  .visual-cards-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ================= POEMS GRID ================= */

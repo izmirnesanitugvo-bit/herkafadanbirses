@@ -3,7 +3,7 @@
   "school": "İTÜ Geliştirme Vakfı Özel İzmir Ortaokulu",
   "slogan": "Okumak düşünmektir. Düşünmek yarının mimarisidir.",
   "academicYear": "2026-2027",
-  "defaultMonth": "kasim",
+  "defaultMonth": "aralik",
   "heroImage": "assets/hero/hero-cover.jpg",
   "logoImage": "assets/hero/itugvo-logo.png",
   "months": [
@@ -46,9 +46,10 @@
       "shortLabel": "Ara",
       "color": "#5b7a38",
       "accent": "#5b7a38",
-      "status": "upcoming",
-      "subtitle": "Yakında yayında",
-      "themeStyle": "themed"
+      "status": "published",
+      "subtitle": "2027’ye Mektubumuz Var — Yeni Yıl Özel Sayısı",
+      "themeStyle": "themed",
+      "file": "data/months/aralik.json"
     },
     {
       "id": "ocak",

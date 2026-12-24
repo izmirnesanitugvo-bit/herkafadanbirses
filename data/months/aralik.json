@@ -1,0 +1,120 @@
+{
+  "id": "aralik",
+  "label": "Aralık",
+  "title": "Aralık Ayı — 2027’ye Mektubumuz Var",
+  "subtitle": "Yeni yıla umutla yazılmış öğrenci mektupları",
+  "themeStyle": "themed",
+  "sections": [
+    {
+      "id": "2027ye-mektubumuz-var",
+      "navLabel": "2027’ye Mektuplar",
+      "title": "2027’ye Mektubumuz Var",
+      "banner": {
+        "style": "themed",
+        "color": "#5b7a38",
+        "eyebrow": "Aralık Özel Sayısı",
+        "title": "2027’YE MEKTUBUMUZ VAR",
+        "subtitle": "Yeni yıla umutla yazılan samimi satırlar"
+      },
+      "blocks": [
+        {
+          "type": "intro",
+          "eyebrow": "Editörün Notu",
+          "title": "2027’ye Mektubumuz Var",
+          "paragraphs": [
+            "Bir yılı daha geride bırakırken yeni bir başlangıcın eşiğinde duruyoruz. Bu blog sayfasında 2027’ye girerken kaleme alınmış birbirinden samimi mektupları bir araya getirdik. Her satırda bazen bir sınav hedefi ya da bir LEGO seti heyecanı; bazen sağlık, huzur ve bereket duası; bazen de daha güzel bir dünya özlemi var.",
+            "Farklı bakış açılarından yazılan bu mektupların ortak noktası ise aynı: **UMUT.**",
+            "Kimi geleceğe “Sevgili 2027” diye sesleniyor, kimi yeni yılı kendi içinde bir yolculuk gibi karşılıyor ama hepsi 365 günün sonunda gülümseyerek hatırlanacak anılar biriktirme isteği taşıyor.",
+            "Aşağıdaki mektupları okurken kendi 2027 dileklerinizi de hatırlamanız dileğiyle… Yeni yılın hepimize sağlık, huzur, başarı ve güzel sürprizler getirmesi umuduyla…"
+          ],
+          "highlight": "Keyifli okumalar!"
+        },
+        {
+          "type": "visual_cards",
+          "items": [
+            {
+              "student": "Adem Mahfoud",
+              "src": "assets/months/aralik/adem-mahfoud.jpg",
+              "caption": "Adem Mahfoud — 2027’ye Mektup"
+            },
+            {
+              "student": "Ali Aras Kurnaz",
+              "src": "assets/months/aralik/ali-aras-kurnaz.jpg",
+              "caption": "Ali Aras Kurnaz — 2027’ye Mektup"
+            },
+            {
+              "student": "Alinda Özümit",
+              "src": "assets/months/aralik/alinda-ozumit.jpg",
+              "caption": "Alinda Özümit — 2027’ye Mektup"
+            },
+            {
+              "student": "Alya Gözdaş",
+              "src": "assets/months/aralik/alya-gozdas.jpg",
+              "caption": "Alya Gözdaş — 2027’ye Mektup"
+            },
+            {
+              "student": "Arda Kaptan",
+              "src": "assets/months/aralik/arda-kaptan.jpg",
+              "caption": "Arda Kaptan — 2027’ye Mektup"
+            },
+            {
+              "student": "Bulut Ali Çalışkan",
+              "src": "assets/months/aralik/bulut-ali-caliskan.jpg",
+              "caption": "Bulut Ali Çalışkan — 2027’ye Mektup"
+            },
+            {
+              "student": "Demir Erol",
+              "src": "assets/months/aralik/demir-erol.jpg",
+              "caption": "Demir Erol — 2027’ye Mektup"
+            },
+            {
+              "student": "Duru Arslan",
+              "src": "assets/months/aralik/duru-arslan.jpg",
+              "caption": "Duru Arslan — 2027’ye Mektup"
+            },
+            {
+              "student": "Emir Yeter",
+              "src": "assets/months/aralik/emir-yeter.jpg",
+              "caption": "Emir Yeter — 2027’ye Mektup"
+            },
+            {
+              "student": "Erdem Sevim",
+              "src": "assets/months/aralik/erdem-sevim.jpg",
+              "caption": "Erdem Sevim — 2027’ye Mektup"
+            },
+            {
+              "student": "Mehmet Efe Deniz",
+              "src": "assets/months/aralik/mehmet-efe-deniz.jpg",
+              "caption": "Mehmet Efe Deniz — 2027’ye Mektup"
+            },
+            {
+              "student": "Rüya Kırkgöz",
+              "src": "assets/months/aralik/ruya-kirkgoz.jpg",
+              "caption": "Rüya Kırkgöz — 2027’ye Mektup"
+            },
+            {
+              "student": "Tuna Göçü",
+              "src": "assets/months/aralik/tuna-gocu.jpg",
+              "caption": "Tuna Göçü — 2027’ye Mektup"
+            },
+            {
+              "student": "Yahya Eymen Köse",
+              "src": "assets/months/aralik/yahya-eymen-kose.jpg",
+              "caption": "Yahya Eymen Köse — 2027’ye Mektup"
+            },
+            {
+              "student": "Zekiye Duru Çopur",
+              "src": "assets/months/aralik/zekiye-duru-copur.jpg",
+              "caption": "Zekiye Duru Çopur — 2027’ye Mektup"
+            },
+            {
+              "student": "Zeynep Sena Bolatoğlu",
+              "src": "assets/months/aralik/zeynep-sena-bolatoglu.jpg",
+              "caption": "Zeynep Sena Bolatoğlu — 2027’ye Mektup"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
