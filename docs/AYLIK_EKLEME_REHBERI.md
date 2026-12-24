@@ -36,7 +36,8 @@ Her ay `data/months/<ay-id>.json` dosyası ile tanımlanır ve aşağıdaki blok
 Yeni ay eklendikten sonra:
 1. `node scripts/validate-data.mjs` çalıştırılır (JSON ve tüm görsel yolları kontrol edilir).
 2. `git add . && git commit -m "<Ay> sayısı eklendi" && git push` ile okulun GitHub Pages sitesi otomatik olarak aynı kalıcı linkte güncellenir.
-3. İstenirse Cloudflare Pages (`itugvoblog`) yedeği de aynı dosyalarla güncellenir.
+3. **Zorunlu Yerel Yedek:** Her aylık güncellemenin ardından mutlaka `powershell -ExecutionPolicy Bypass -File scripts\yedek-al.ps1` çalıştırılarak `yedekler\` klasöründeki güncel ZIP yedeği yenilenir (bu klasör GitHub'a yüklenmez).
+4. İstenirse Cloudflare Pages (`itugvoblog`) yedeği de aynı dosyalarla güncellenir.
 
 ## Yerel Yedekleme ve Acil Taşıma (Başka Hesaba Yükleme)
 Tüm blog sayıları ve görseller zaten **bilgisayarınızda aylara göre düzenli şekilde** saklanmaktadır:
